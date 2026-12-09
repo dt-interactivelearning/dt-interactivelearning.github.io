@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>A3.4 Introduction to electronic systems · IB DT 2027</title>
+<meta name="description" content="A student companion for the IB Diploma Programme Design Technology course (first assessment 2027).">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#fbf6ea">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="DT Textbook">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="book.css?v=b8640600">
+<script>document.documentElement.classList.add('js');try{var d=document.documentElement,t=localStorage.getItem('dt-textbook-theme');if(t==='light'||t==='dark')d.dataset.theme=t;if(localStorage.getItem('dt-textbook-look')==='studio')d.dataset.look='studio'}catch(e){}</script>
+<script src="progress.js?v=b8640600" defer></script>
+<script src="app.js?v=b8640600" defer></script>
+<script src="widgets.js?v=b8640600" defer></script>
+<script src="study.js?v=b8640600" defer></script>
+</head>
+<body>
+<div class="book" data-page="chapter" data-offline="on" data-calendar="off" data-strand="A"><a class="skip-link" href="#main">Skip to content</a><header class="topbar"><button type="button" class="tb-btn tb-menu" hidden aria-label="Menu" aria-expanded="false" aria-controls="book-menu"><span class="tb-menu-icon" aria-hidden="true"></span></button><nav class="book-menu" id="book-menu" aria-label="Book menu" hidden><ul><li><a class="bm-link" href="index.html">Home</a></li><li class="bm-continue" hidden><a class="bm-link" href="index.html"><span class="bm-dir">Continue</span><span class="bm-sub"></span></a></li><li class="bm-steps" hidden><a class="bm-link bm-prev" href="#"><span class="bm-dir">Previous section</span><span class="bm-sub"></span></a><a class="bm-link bm-next" href="#"><span class="bm-dir">Next section</span><span class="bm-sub"></span></a></li><li class="bm-row"><span class="bm-label" id="bm-look">Look</span><span class="bm-seg" role="group" aria-labelledby="bm-look"><button type="button" data-look="workshop" aria-pressed="false">Workshop</button><button type="button" data-look="studio" aria-pressed="false">Studio</button></span></li><li class="bm-row"><span class="bm-label" id="bm-theme">Colour</span><span class="bm-seg" role="group" aria-labelledby="bm-theme"><button type="button" data-theme="auto" aria-pressed="false">Device</button><button type="button" data-theme="light" aria-pressed="false">Light</button><button type="button" data-theme="dark" aria-pressed="false">Dark</button></span></li><li class="bm-row"><span class="bm-label" id="bm-level">Your level</span><span class="bm-seg" role="group" aria-labelledby="bm-level"><button type="button" data-level="SL" aria-pressed="false">SL</button><button type="button" data-level="HL" aria-pressed="false">HL</button></span></li><li><button type="button" class="bm-link bm-send">Send progress to my teacher</button><p class="bm-msg" role="status"></p></li><li class="bm-more"><a class="bm-link" href="exam-technique.html#command-terms">Command terms</a><a class="bm-link" href="glossary.html">Glossary</a><a class="bm-link" href="search.html">Search</a></li></ul></nav><a class="topbar-title" href="index.html">IB DT 2027</a><div class="topbar-links"><a class="tb-btn tb-home" href="index.html">Home</a><a class="tb-btn tb-map" href="#book-nav" aria-controls="book-nav" aria-expanded="false">Map</a><a class="tb-btn tb-search" href="search.html">Search</a><a class="tb-btn tb-sections" href="#chapter-toc">Sections</a></div></header><main id="main" tabindex="-1"><article class="chapter has-notes"><header class="chapter-head title-block"><div class="tb-id"><p class="chapter-code">A3.4</p><p class="tb-small">Sheet 07 / 24 · Unit 5</p></div><div class="tb-main"><p class="tb-small">Column A · Design in theory</p><h1><span class="tb-title">Introduction to electronic systems</span></h1></div><div class="tb-level"><p class="tb-lv is-hl">HL only</p><p class="tb-small">14 statements</p></div><div class="tb-dim" id="tb-dim" hidden></div></header><details class="chapter-toc" id="chapter-toc"><summary>In this chapter <span class="toc-count">14 parts</span></summary><ol><li><a href="#A3.4.1"><span class="toc-code">A3.4.1</span> Input, process, output and feedback</a></li><li><a href="#A3.4.2"><span class="toc-code">A3.4.2</span> Designing electronics responsibly</a></li><li><a href="#A3.4.3"><span class="toc-code">A3.4.3</span> Analogue or digital</a></li><li><a href="#A3.4.4"><span class="toc-code">A3.4.4</span> Analogue systems: quantities, units and multipliers</a></li><li><a href="#A3.4.5"><span class="toc-code">A3.4.5</span> Digital systems: bits, logic and memory</a></li><li><a href="#A3.4.6"><span class="toc-code">A3.4.6</span> Components and their purposes</a></li><li><a href="#A3.4.7"><span class="toc-code">A3.4.7</span> Input devices</a></li><li><a href="#A3.4.8"><span class="toc-code">A3.4.8</span> Processing devices: signal conditioning and program control</a></li><li><a href="#A3.4.9"><span class="toc-code">A3.4.9</span> Control circuits and the microcontroller as a PIC</a></li><li><a href="#A3.4.10"><span class="toc-code">A3.4.10</span> Output devices</a></li><li><a href="#A3.4.11"><span class="toc-code">A3.4.11</span> Feedback: open-loop and closed-loop systems</a></li><li><a href="#A3.4.12"><span class="toc-code">A3.4.12</span> Operational amplifiers</a></li><li><a href="#A3.4.13"><span class="toc-code">A3.4.13</span> Embedded systems</a></li><li><a href="#A3.4.14"><span class="toc-code">A3.4.14</span> Circuit diagrams</a></li><li class="toc-section" data-key="case-studies"><a href="#case-studies">Case studies</a></li><li class="toc-section" data-key="glossary"><a href="#glossary">Glossary</a></li><li class="toc-section" data-key="check-your-understanding"><a href="#check-your-understanding">Check your understanding</a></li></ol><p class="toc-tools">8 core tools and 4 extra, folded until you open them. The core tools practise what the syllabus asks.</p><p class="toc-check"><a href="check.html?c=A3.4">Check what I know in this chapter</a>, without the reading.</p></details><div class="chapter-body"><div class="book-intro"><p>Press the button at a pedestrian crossing and, a few seconds later, a light somewhere decides to change; walk into a bright room and your phone dims or brightens its screen without being asked; boil a kettle and it clicks itself off. None of these is magic, and none needs an electronics engineer to explain it. Each is the same short chain: something senses, something decides, something acts. Designers have to understand that chain because it fixes a product&rsquo;s size, cost, power supply, safety and working life.</p>
+<p>This chapter lets you take the chain apart. You will sort components into input, process and output, name every circuit symbol on the guide&rsquo;s list from its shape alone, try the six logic gates, watch an analogue signal turn into a digital one, and see how a light-dependent resistor switches a night light on. The syllabus asks how electronics are present in everyday products and breaks the topic into fourteen statements, A3.4.1 to A3.4.14, which this chapter follows in order.</p>
+</div><section class="chapter-section" id="key-concepts" data-section="key-concepts" data-tick="1"><div class="section-head"><h2>Key concepts</h2></div><h3 id="A3.4.1" class="stmt"><span class="stmt-code">A3.4.1</span> Input, process, output and feedback</h3>
+<p>An <strong><a class="gl-link" href="#gl-electronic-system">electronic system</a></strong> is a group of components connected so that together they sense a condition, decide what to do about it and act. However complex the product, its behaviour fits three stages, with a fourth that closes the loop.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 1: A3.4.1 Input, process, output and feedback"><table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What it does</th>
+<th>In an automatic sliding door</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input</td>
+<td>Detects a change or an instruction and produces an electrical signal</td>
+<td>An infrared sensor detects someone approaching</td>
+</tr>
+<tr>
+<td>Process</td>
+<td>Decides what should happen, by fixed circuitry or a program</td>
+<td>A controller checks the signal against the door&rsquo;s state</td>
+</tr>
+<tr>
+<td>Output</td>
+<td>Acts: movement, light, sound, heat or a display</td>
+<td>A motor opens the door</td>
+</tr>
+<tr>
+<td><strong>Feedback</strong></td>
+<td>Measures the result and returns it to the process stage for correction</td>
+<td>A position sensor reports the door fully open; the motor stops</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" role="img" aria-label="Block diagram of an electronic system: input, process and output boxes joined by arrows from left to right, with a feedback arrow from the output back to the process stage">
+<rect x="20" y="36" width="110" height="64" rx="8" class="d-surface2"/><rect x="20" y="36" width="110" height="64" rx="8" class="d-line" stroke-width="2"/>
+<text x="75" y="62" class="d-head" text-anchor="middle">Input</text>
+<text x="75" y="84" class="d-small" text-anchor="middle">sensor or switch</text>
+<rect x="185" y="36" width="110" height="64" rx="8" class="d-surface2"/><rect x="185" y="36" width="110" height="64" rx="8" class="d-line" stroke-width="2"/>
+<text x="240" y="62" class="d-head" text-anchor="middle">Process</text>
+<text x="240" y="84" class="d-small" text-anchor="middle">gates or program</text>
+<rect x="350" y="36" width="110" height="64" rx="8" class="d-surface2"/><rect x="350" y="36" width="110" height="64" rx="8" class="d-line" stroke-width="2"/>
+<text x="405" y="62" class="d-head" text-anchor="middle">Output</text>
+<text x="405" y="84" class="d-small" text-anchor="middle">motor or light</text>
+<line x1="132" y1="68" x2="175.8" y2="68" class="d-line" stroke-width="2.5"/><polygon points="183,68 174,72 174,64" class="d-ink"/>
+<line x1="297" y1="68" x2="340.8" y2="68" class="d-line" stroke-width="2.5"/><polygon points="348,68 339,72 339,64" class="d-ink"/>
+<text x="75" y="22" class="d-small" text-anchor="middle">Detects</text>
+<text x="240" y="22" class="d-small" text-anchor="middle">Decides</text>
+<text x="405" y="22" class="d-small" text-anchor="middle">Acts</text>
+<path d="M405,100 V150 H240 V104" class="d-warm-line" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+
+<polygon points="240,102 233,114 247,114" style="fill:var(--studied)"/>
+<text x="322" y="170" class="d-small" text-anchor="middle">Feedback: a sensor measures the result</text>
+<text x="240" y="196" class="d-small" text-anchor="middle">Signals pass left to right; feedback returns the result to the process stage</text>
+</svg><figcaption>The three stages of an electronic system and the feedback path that returns the result to the process stage.</figcaption></figure>
+<p>Signals, <a class="gl-link" href="#gl-voltage">voltages</a> carrying information, pass between the stages. Designers draw the stages as labelled boxes joined by arrows, a block diagram, before choosing any component, because it fixes what the system must do separately from how. Feedback is optional: a torch has none and lights whether or not the room needed it, while a thermostat measures the result of its own output, the room temperature, and switches the heating off at the target.</p>
+<div class="widget" data-widget="block-sorter" data-tier="core" role="group" aria-labelledby="tool-01"><p class="widget-kicker" id="tool-01" role="heading" aria-level="4"><span class="tool-no">Tool 01</span> <span class="tool-name">Input, process or output?</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<p>Notice that the processing components (the <a class="gl-link" href="#gl-microcontroller">microcontroller</a>, the op-amp, the gate) never touch the outside world directly: <a class="gl-link" href="#gl-sensor">sensors</a> bring it in and outputs act on it.</p>
+<div class="quick-check" id="qc-1" data-check="qc-1" data-stmt="A3.4.1" role="group" aria-labelledby="qc-1-k"><p class="qc-kicker" id="qc-1-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.1</span></p><p class="qc-question">A dishwasher has a sensor that measures the temperature of the water, and its controller switches the heater off when the water is hot enough. Which part provides the feedback?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">The heating element, because it makes the temperature change</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">B</span><span class="qc-text">The temperature sensor, because its signal returns</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">The start button, because it begins the programme</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">The controller, because it decides when to switch off</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>Feedback is a measurement of the result sent back to the process stage, which here is the sensor reading. The heater is the output and the button is an input, and the controller is the process stage that receives the feedback rather than supplying it.</div></div>
+<div class="quick-check" id="qc-2" data-check="qc-2" data-stmt="A3.4.1" data-alt="1" hidden role="group" aria-labelledby="qc-2-k"><p class="qc-kicker" id="qc-2-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.1</span></p><p class="qc-question">A bicycle computer has a sensor that detects a magnet on the wheel, a chip that counts the pulses and works out the speed, and a display. Which row names the stages correctly?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">Input: the wheel sensor; process: the chip; output: the display</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Input: the display; process: the wheel sensor; output: the chip</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Input: the chip; process: the display; output: the wheel sensor</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">Input: the wheel sensor; process: the display; output: the chip</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>The sensor brings the change in (input), the chip decides what it means (process) and the display shows the result (output). The other rows put a processing part at the input or treat the display, which only shows the result, as the place where decisions are made.</div></div>
+<aside class="callout callout-try"><p class="callout-title"><span class="callout-kind">Try it</span> Draw a block diagram</p><p>Choose a product with a button and an output you can see, such as an electric toothbrush, a bicycle light or a microwave. In five minutes draw boxes for input, process and output and write a real part in each. Then decide whether the product measures the result of what it does. If it does, draw the feedback arrow; if not, say what would have to be added.</p></aside>
+<div class="my-notes" data-stmt="A3.4.1" data-title="Input, process, output and feedback"></div>
+<h3 id="A3.4.2" class="stmt"><span class="stmt-code">A3.4.2</span> Designing electronics responsibly</h3>
+<p>Electronics are ubiquitous, and that reach gives designers responsibilities beyond making a circuit work.</p>
+<p>Safety comes first: a product must not shock, overheat or burn when used, misused or faulty, which means insulation, fuses, correctly rated components and testing to the standards behind marks such as CE in the European Union. Energy comes second: electronics draw power while working and often while apparently off, so low-power components, <a class="gl-link" href="#gl-light-emitting-diode-led">LED</a> lighting, sleep modes and energy harvested from light or motion all matter.</p>
+<p>Materials and waste come third: the European RoHS rules have restricted lead, mercury, cadmium and other hazardous substances in electronics since 2006, yet the <em>Global E-waste Monitor 2024</em> (ITU and UNITAR) found that only 22.3% of the 62 million tonnes of e-waste generated in 2022 was documented as properly collected and recycled, and forecast 82 million tonnes a year by 2030. Design for disassembly, repair and long software support, as in the Fairphone case study, is the answer.</p>
+<p>Improvement comes fourth: electronics should make a task safer, quicker, healthier or possible for someone previously excluded, not add features for their own sake. Connected products add a fifth, the security and privacy of the data they collect.</p>
+<p>You should be able to identify products that meet these aims, and marks and labels are the first evidence. CE means the maker declares that the product meets European safety rules, and a UL listing means an independent laboratory tested a sample; the EU energy label rates efficiency, and the US Energy Star mark shows that a product meets an efficiency standard. An LED lamp delivers the light of a 60 W filament bulb for under 10 W and lasts many times longer. A washing machine or fridge with a high energy label rating (A on the European scale that was reset in 2021) uses a fraction of the energy of one from twenty years ago, through better insulation, inverter-driven motors and <a class="gl-link" href="#gl-sensor">sensors</a> that match water and heat to the load.</p>
+<p>A self-powered wireless light switch harvests the energy of the finger-press itself to send its radio signal, so it needs no battery and no wiring. A smoke alarm with a sealed ten-year battery uses so little <a class="gl-link" href="#gl-current">current</a> that it never needs a battery change, removing the most common cause of a disabled alarm. The Fairphone in the case studies is the example of safety, long life and minimal waste designed in together.</p>
+<div class="quick-check" id="qc-3" data-check="qc-3" data-stmt="A3.4.2" role="group" aria-labelledby="qc-3-k"><p class="qc-kicker" id="qc-3-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.2</span></p><p class="qc-question">A manufacturer wants a new wireless speaker to produce as little e-waste as possible. Which design decision does most to achieve that?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Gluing the case shut so that it looks thinner</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Adding an always-on Wi-Fi module so that it can be updated</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">Fixing the battery with screws and a standard connector</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">Choosing a cheaper battery, so that the whole speaker is cheap to replace when the battery fails</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A battery that can be replaced extends the product’s life, which is what reduces waste. Gluing the case prevents repair, software updates can lengthen a product&rsquo;s life, but an always-on module adds standby energy and does nothing for a battery that wears out, and a cheaper battery makes replacement of the whole product more likely.</div></div>
+<div class="quick-check" id="qc-4" data-check="qc-4" data-stmt="A3.4.2" data-alt="1" hidden role="group" aria-labelledby="qc-4-k"><p class="qc-kicker" id="qc-4-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.2</span></p><p class="qc-question">Which design choice best suits an electronic product that is meant to use minimal energy?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">A filament bulb in place of an LED</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">A display that stays fully lit all day and cannot be dimmed</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">A processor that runs at full power even when nothing is happening</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">A charger that draws almost nothing when nothing is plugged in</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A very low standby draw means almost no energy is wasted while the product is idle. A filament bulb gives out much of its energy as heat, and a display or processor that never idles uses power for no benefit.</div></div>
+<div class="my-notes" data-stmt="A3.4.2" data-title="Designing electronics responsibly"></div>
+<h3 id="A3.4.3" class="stmt"><span class="stmt-code">A3.4.3</span> Analogue or digital</h3>
+<p>An <strong><a class="gl-link" href="#gl-analogue-signal">analogue signal</a></strong> varies continuously and can take any value in its range, like a mercury thermometer&rsquo;s column or a microphone&rsquo;s output. A <strong><a class="gl-link" href="#gl-digital-signal">digital signal</a></strong> takes only separate, fixed values, almost always two, so information travels as a pattern of highs and lows.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 2: A3.4.3 Analogue or digital"><table>
+<thead>
+<tr>
+<td></td>
+<th>Analogue system</th>
+<th>Digital system</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Signal</td>
+<td>Continuous; any value in a range</td>
+<td>Discrete; two levels, 0 and 1</td>
+</tr>
+<tr>
+<td>Strengths</td>
+<td>Represents natural quantities directly; simple circuits for simple jobs</td>
+<td>Rejects noise; stores and copies data exactly; reprogrammable</td>
+</tr>
+<tr>
+<td>Weaknesses</td>
+<td>Noise and tolerances add errors; hard to store or copy exactly</td>
+<td>Needs conversion in and out; resolution limited by bits</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>Radio tuning dial, needle speedometer, valve amplifier</td>
+<td>Digital watch, smartphone processor, traffic-light controller</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 208" role="img" aria-label="Two graphs of voltage against time. The analogue signal is a smooth wave that takes every value between 0 and 5 volts. The digital signal switches between two levels only, 0 volts and 5 volts">
+<text x="120" y="20" class="d-head" text-anchor="middle">Analogue</text>
+<line x1="40" y1="36" x2="40" y2="150" class="d-line" stroke-width="2"/>
+<line x1="40" y1="150" x2="230" y2="150" class="d-line" stroke-width="2"/>
+<text x="34" y="56" class="d-small" text-anchor="end">5 V</text>
+<text x="34" y="154" class="d-small" text-anchor="end">0 V</text>
+<text x="230" y="172" class="d-small" text-anchor="end">time</text>
+<text x="360" y="20" class="d-head" text-anchor="middle">Digital</text>
+<line x1="280" y1="36" x2="280" y2="150" class="d-line" stroke-width="2"/>
+<line x1="280" y1="150" x2="470" y2="150" class="d-line" stroke-width="2"/>
+<text x="274" y="56" class="d-small" text-anchor="end">5 V</text>
+<text x="274" y="154" class="d-small" text-anchor="end">0 V</text>
+<text x="470" y="172" class="d-small" text-anchor="end">time</text>
+<polyline points="40,93 41,90 42,87.1 43,84.1 44,81.2 45,78.4 46,75.6 47,72.9 48,70.3 49,67.8 50,65.4 51,63.1 52,60.9 53,58.9 54,57 55,55.3 56,53.8 57,52.4 58,51.2 59,50.2 60,49.4 61,48.7 62,48.3 63,48.1 64,48 65,48.2 66,48.5 67,49 68,49.8 69,50.7 70,51.8 71,53.1 72,54.5 73,56.2 74,58 75,59.9 76,62 77,64.2 78,66.5 79,69 80,71.6 81,74.2 82,77 83,79.8 84,82.7 85,85.6 86,88.5 87,91.5 88,94.5 89,97.5 90,100.4 91,103.3 92,106.2 93,109 94,111.8 95,114.4 96,117 97,119.5 98,121.8 99,124 100,126.1 101,128 102,129.8 103,131.5 104,132.9 105,134.2 106,135.3 107,136.2 108,137 109,137.5 110,137.8 111,138 112,137.9 113,137.7 114,137.3 115,136.6 116,135.8 117,134.8 118,133.6 119,132.2 120,130.7 121,129 122,127.1 123,125.1 124,122.9 125,120.6 126,118.2 127,115.7 128,113.1 129,110.4 130,107.6 131,104.8 132,101.9 133,98.9 134,96 135,93 136,90 137,87.1 138,84.1 139,81.2 140,78.4 141,75.6 142,72.9 143,70.3 144,67.8 145,65.4 146,63.1 147,60.9 148,58.9 149,57 150,55.3 151,53.8 152,52.4 153,51.2 154,50.2 155,49.4 156,48.7 157,48.3 158,48.1 159,48 160,48.2 161,48.5 162,49 163,49.8 164,50.7 165,51.8 166,53.1 167,54.5 168,56.2 169,58 170,59.9 171,62 172,64.2 173,66.5 174,69 175,71.6 176,74.2 177,77 178,79.8 179,82.7 180,85.6 181,88.5 182,91.5 183,94.5 184,97.5 185,100.4 186,103.3 187,106.2 188,109 189,111.8 190,114.4 191,117 192,119.5 193,121.8 194,124 195,126.1 196,128 197,129.8 198,131.5 199,132.9 200,134.2 201,135.3 202,136.2 203,137 204,137.5 205,137.8 206,138 207,137.9 208,137.7 209,137.3 210,136.6 211,135.8 212,134.8 213,133.6 214,132.2 215,130.7 216,129 217,127.1 218,125.1 219,122.9 220,120.6 221,118.2 222,115.7 223,113.1 224,110.4 225,107.6 226,104.8 227,101.9 228,98.9 229,96 230,93" class="d-accent-line" stroke-width="3" stroke-linejoin="round"/>
+<path d="M280,150 H300 V52 H340 V150 H360 V52 H380 V150 H420 V52 H440 V150 H460" class="d-warm-line" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="125" y="196" class="d-small" text-anchor="middle">any value between 0 V and 5 V</text>
+<text x="365" y="196" class="d-small" text-anchor="middle">two levels: 0 (0 V) and 1 (5 V)</text>
+</svg><figcaption>An analogue signal can take any value in its range; a digital signal takes only two.</figcaption></figure>
+<p>Most products are mixed. The physical world is analogue, so <a class="gl-link" href="#gl-sensor">sensors</a> and loudspeakers are analogue devices, while processing is almost always digital because it is cheap, exact and programmable. A phone call turns the microphone&rsquo;s <a class="gl-link" href="#gl-voltage">voltage</a> into numbers with an <strong><a class="gl-link" href="#gl-analogue-to-digital-converter-adc">analogue-to-digital converter (ADC)</a></strong>, processes and transmits them, and turns them back into a voltage for the earpiece with a digital-to-analogue converter (DAC). Analogue is not old-fashioned: it is where every digital system meets the world.</p>
+<div class="widget" data-widget="analogue-digital-sorter" data-tier="core" role="group" aria-labelledby="tool-02"><p class="widget-kicker" id="tool-02" role="heading" aria-level="4"><span class="tool-no">Tool 02</span> <span class="tool-name">Analogue or digital?</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<details class="widget-extra" data-widget-extra="signal-viewer"><summary><span class="tool-no">Tool 03</span> <span class="we-kind">Extra practice</span> <span class="we-name">Analogue signal and its digital copy</span><span class="we-purpose">Change bits and samples to see how a digital copy follows an analogue wave</span></summary><div class="widget" data-widget="signal-viewer" data-tier="extra" role="group" aria-labelledby="tool-03"><p class="widget-kicker" id="tool-03" role="heading" aria-level="4"><span class="tool-no">Tool 03</span> <span class="tool-name">Analogue signal and its digital copy</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div></details>
+<p>A digital copy never quite matches the smooth analogue signal: adding bits makes the steps finer, and adding samples makes it follow the wave more often, but neither makes it identical.</p>
+<div class="quick-check" id="qc-5" data-check="qc-5" data-stmt="A3.4.3" role="group" aria-labelledby="qc-5-k"><p class="qc-kicker" id="qc-5-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.3</span></p><p class="qc-question">A recording is copied many times. Why can a digital copy stay identical to the original while an analogue copy gradually gets worse?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">A digital signal has more levels than an analogue one, so no noise can ever change what it carries</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">B</span><span class="qc-text">A digital receiver only has to tell high from low, so small noise changes nothing that is stored</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">An analogue signal is converted by an ADC before each copy, and the conversion adds errors each time</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">A digital signal varies continuously, so errors in one direction cancel those in the other</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A digital copy passes on a pattern of two levels, so a little noise leaves each bit unchanged, whereas noise added to a continuous signal becomes part of it and builds up with each copy. A digital signal has fewer levels, not more, and it is the analogue signal that varies continuously.</div></div>
+<div class="quick-check" id="qc-6" data-check="qc-6" data-stmt="A3.4.3" data-alt="1" hidden role="group" aria-labelledby="qc-6-k"><p class="qc-kicker" id="qc-6-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.3</span></p><p class="qc-question">An audio recorder stores each sample of a sound using 8 bits. How many different levels can one sample take?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">8</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">128</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">256</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">512</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>Each extra bit doubles the number of levels, so 8 bits give 2⁸ = 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 256. Eight is the number of bits, not the number of levels; 128 is 2⁷, one bit short; and 512 is 2⁹, one bit too many.</div></div>
+<div class="my-notes" data-stmt="A3.4.3" data-title="Analogue or digital"></div>
+<h3 id="A3.4.4" class="stmt"><span class="stmt-code">A3.4.4</span> Analogue systems: quantities, units and multipliers</h3>
+<p>The simplest <a class="gl-link" href="#gl-analogue-signal">analogue signal</a> is a sine wave. Its <em>amplitude</em> is its peak value, its <em>period</em> T the time for one cycle, measured in seconds, and its <strong><a class="gl-link" href="#gl-frequency">frequency</a></strong> f the number of cycles per second in hertz (Hz), so f = 1/T; UK mains at 50 Hz has a period of 20 ms. In direct <a class="gl-link" href="#gl-current">current</a> (DC), as from a battery, the <a class="gl-link" href="#gl-voltage">voltage</a> keeps one direction; in alternating current (AC), as in the mains, it keeps reversing.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" role="img" aria-label="A sine wave of voltage against time, with its amplitude marked from the centre line to a peak and its period T marked from one peak to the next">
+<line x1="84" y1="100" x2="470" y2="100" class="d-line" stroke-width="2"/>
+<text x="470" y="118" class="d-small" text-anchor="end">time</text>
+<polyline points="110.0,100.0 112.5,93.3 115.0,86.6 117.5,80.2 120.0,74.0 122.5,68.1 125.0,62.6 127.5,57.6 130.0,53.1 132.5,49.2 135.0,45.9 137.5,43.4 140.0,41.5 142.5,40.4 145.0,40.0 147.5,40.4 150.0,41.5 152.5,43.4 155.0,45.9 157.5,49.2 160.0,53.1 162.5,57.6 165.0,62.6 167.5,68.1 170.0,74.0 172.5,80.2 175.0,86.6 177.5,93.3 180.0,100.0 182.5,106.7 185.0,113.4 187.5,119.8 190.0,126.0 192.5,131.9 195.0,137.4 197.5,142.4 200.0,146.9 202.5,150.8 205.0,154.1 207.5,156.6 210.0,158.5 212.5,159.6 215.0,160.0 217.5,159.6 220.0,158.5 222.5,156.6 225.0,154.1 227.5,150.8 230.0,146.9 232.5,142.4 235.0,137.4 237.5,131.9 240.0,126.0 242.5,119.8 245.0,113.4 247.5,106.7 250.0,100.0 252.5,93.3 255.0,86.6 257.5,80.2 260.0,74.0 262.5,68.1 265.0,62.6 267.5,57.6 270.0,53.1 272.5,49.2 275.0,45.9 277.5,43.4 280.0,41.5 282.5,40.4 285.0,40.0 287.5,40.4 290.0,41.5 292.5,43.4 295.0,45.9 297.5,49.2 300.0,53.1 302.5,57.6 305.0,62.6 307.5,68.1 310.0,74.0 312.5,80.2 315.0,86.6 317.5,93.3 320.0,100.0 322.5,106.7 325.0,113.4 327.5,119.8 330.0,126.0 332.5,131.9 335.0,137.4 337.5,142.4 340.0,146.9 342.5,150.8 345.0,154.1 347.5,156.6 350.0,158.5 352.5,159.6 355.0,160.0 357.5,159.6 360.0,158.5 362.5,156.6 365.0,154.1 367.5,150.8 370.0,146.9 372.5,142.4 375.0,137.4 377.5,131.9 380.0,126.0 382.5,119.8 385.0,113.4 387.5,106.7 390.0,100.0 392.5,93.3 395.0,86.6 397.5,80.2 400.0,74.0 402.5,68.1 405.0,62.6 407.5,57.6 410.0,53.1 412.5,49.2 415.0,45.9 417.5,43.4 420.0,41.5 422.5,40.4 425.0,40.0 427.5,40.4 430.0,41.5 432.5,43.4 435.0,45.9 437.5,49.2 440.0,53.1 442.5,57.6 445.0,62.6 447.5,68.1 450.0,74.0 452.5,80.2 455.0,86.6 457.5,93.3 460.0,100.0" class="d-accent-line" stroke-width="3" stroke-linejoin="round"/>
+<line x1="84" y1="40" x2="145" y2="40" class="d-line" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="84" y1="100" x2="84.0" y2="48.0" class="d-line" stroke-width="2"/><polygon points="84,40 87.5,48.0 80.5,48.0" class="d-ink"/><line x1="84" y1="40" x2="84.0" y2="92.0" class="d-line" stroke-width="2"/><polygon points="84,100 80.5,92.0 87.5,92.0" class="d-ink"/>
+<line x1="84" y1="176" x2="84" y2="108" class="d-line" stroke-width="2"/><line x1="84" y1="40" x2="84" y2="28" class="d-line" stroke-width="2"/><polygon points="84,20 87.5,28 80.5,28" class="d-ink"/><text x="92" y="22" class="d-small" text-anchor="start">voltage</text>
+<text x="4" y="74" class="d-small" text-anchor="start">amplitude</text>
+<line x1="145" y1="26" x2="145" y2="40" class="d-line" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="285" y1="26" x2="285" y2="40" class="d-line" stroke-width="1.5" stroke-dasharray="4 3"/>
+<line x1="215" y1="26" x2="277.0" y2="26.0" class="d-line" stroke-width="2"/><polygon points="285,26 277.0,29.5 277.0,22.5" class="d-ink"/><line x1="215" y1="26" x2="153.0" y2="26.0" class="d-line" stroke-width="2"/><polygon points="145,26 153.0,22.5 153.0,29.5" class="d-ink"/>
+<text x="215" y="14" class="d-small" text-anchor="middle">period T: one cycle</text>
+<text x="240" y="176" class="d-small" text-anchor="middle">frequency f = 1 ÷ T; 50 Hz has T = 20 ms</text>
+</svg><figcaption>A sine wave with its amplitude and period marked.</figcaption></figure>
+<p>Analogue systems are described by five quantities and the SI units the guide names.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 3: A3.4.4 Analogue systems: quantities, units and multipliers"><table>
+<thead>
+<tr>
+<th>Quantity</th>
+<th>Symbol</th>
+<th>SI unit</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Voltage</strong> (potential difference)</td>
+<td>V</td>
+<td>volt (V)</td>
+<td>Electrical push between two points</td>
+</tr>
+<tr>
+<td><strong>Current</strong></td>
+<td>I</td>
+<td>ampere (A)</td>
+<td>Rate of flow of charge</td>
+</tr>
+<tr>
+<td><strong>Resistance</strong></td>
+<td>R</td>
+<td>ohm (Ω)</td>
+<td>Opposition to current</td>
+</tr>
+<tr>
+<td><strong>Frequency</strong></td>
+<td>f</td>
+<td>hertz (Hz)</td>
+<td>Cycles per second of a repeating signal</td>
+</tr>
+<tr>
+<td><strong>Power</strong></td>
+<td>P</td>
+<td>watt (W)</td>
+<td>How fast energy is transferred</td>
+</tr>
+<tr>
+<td>Time (period)</td>
+<td>t, T</td>
+<td>second (s)</td>
+<td>Duration; the time for one cycle of a signal</td>
+</tr>
+</tbody>
+</table></div>
+<p>The quantities are linked: current rises with voltage and falls with <a class="gl-link" href="#gl-resistance">resistance</a> (<a class="gl-link" href="#gl-ohm-s-law">Ohm&rsquo;s law</a>, V = IR, published by Georg Ohm in 1827), and power is voltage multiplied by current (P = VI). So a loudspeaker&rsquo;s volume follows the voltage of the signal driving it, a heater&rsquo;s output follows the current through its element, and a simple rheostat dimmer works by raising the resistance in the lamp&rsquo;s path. Applying these relationships to calculate currents, voltages and the resistance of series and parallel circuits is B3.4 content.</p>
+<details class="widget-extra" data-widget-extra="ohms-law"><summary><span class="tool-no">Tool 04</span> <span class="we-kind">Extra practice</span> <span class="we-name">V, I, R and P</span><span class="we-purpose">Enter voltage and resistance; read the current and power with the right SI prefix</span></summary><div class="widget" data-widget="ohms-law" data-tier="extra" role="group" aria-labelledby="tool-04"><p class="widget-kicker" id="tool-04" role="heading" aria-level="4"><span class="tool-no">Tool 04</span> <span class="tool-name">V, I, R and P</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div></details>
+<p>Mind the units: a 220 Ω <a class="gl-link" href="#gl-resistor">resistor</a> on 5 V passes about 23 mA, which is in milliamperes, not amperes. Pick the largest prefix that keeps the number between 1 and 999.</p>
+<p>Values run from trillionths to trillions, so they carry <strong><a class="gl-link" href="#gl-si-multiplier-prefix">SI multipliers</a></strong>, and the guide lists eight that you must be able to use:</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 4: A3.4.4 Analogue systems: quantities, units and multipliers"><table>
+<thead>
+<tr>
+<th>Prefix</th>
+<th>Symbol</th>
+<th>Multiplier</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pico</td>
+<td>p</td>
+<td>10⁻¹²</td>
+<td>47 pF capacitor</td>
+</tr>
+<tr>
+<td>nano</td>
+<td>n</td>
+<td>10⁻⁹</td>
+<td>100 nF capacitor</td>
+</tr>
+<tr>
+<td>micro</td>
+<td>µ</td>
+<td>10⁻⁶</td>
+<td>10 µA sensor current</td>
+</tr>
+<tr>
+<td>milli</td>
+<td>m</td>
+<td>10⁻³</td>
+<td>20 mA LED current</td>
+</tr>
+<tr>
+<td>kilo</td>
+<td>k</td>
+<td>10³</td>
+<td>4.7 kΩ resistor</td>
+</tr>
+<tr>
+<td>mega</td>
+<td>M</td>
+<td>10⁶</td>
+<td>16 MHz processor clock</td>
+</tr>
+<tr>
+<td>giga</td>
+<td>G</td>
+<td>10⁹</td>
+<td>2.4 GHz Wi-Fi radio</td>
+</tr>
+<tr>
+<td>tera</td>
+<td>T</td>
+<td>10¹²</td>
+<td>1 TB of storage; THz frequencies in research</td>
+</tr>
+</tbody>
+</table></div>
+<p>A 4.7 kΩ resistor is 4,700 Ω; a 100 nF <a class="gl-link" href="#gl-capacitor">capacitor</a> is 10⁻⁷ F; a 16 MHz clock ticks 16 million times a second. Convert to base units before using any value in a calculation.</p>
+<div class="widget" data-widget="multiplier-practice" data-tier="core" role="group" aria-labelledby="tool-05"><p class="widget-kicker" id="tool-05" role="heading" aria-level="4"><span class="tool-no">Tool 05</span> <span class="tool-name">SI multipliers</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<aside class="callout callout-tip"><p class="callout-title"><span class="callout-kind">Exam tip</span> Convert before you calculate</p><p>Write every value in base units before putting it in a formula: 2.2 kΩ is 2,200 Ω and 20 mA is 0.02 A. The commonest slip is using 2.2 where 2,200 was meant. Check the answer for sense afterwards: a small <a class="gl-link" href="#gl-light-emitting-diode-led">LED</a> circuit should carry milliamperes, not amperes.</p></aside>
+<div class="quick-check" id="qc-7" data-check="qc-7" data-stmt="A3.4.4" role="group" aria-labelledby="qc-7-k"><p class="qc-kicker" id="qc-7-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.4</span></p><p class="qc-question">A 2.2 kΩ resistor has 4.4 V across it. What current flows through it?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">2 mA</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">500 A</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">0.2 A</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">2 A</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>V = IR, so I = V ÷ R = 4.4 ÷ 2,200 = 0.002 A, which is 2 mA. 500 A comes from dividing the wrong way round (2,200 ÷ 4.4), 2 A forgets that the k means a thousand, and 0.2 A is a slip in the decimal place.</div></div>
+<div class="quick-check" id="qc-8" data-check="qc-8" data-stmt="A3.4.4" data-alt="1" hidden role="group" aria-labelledby="qc-8-k"><p class="qc-kicker" id="qc-8-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.4</span></p><p class="qc-question">A Wi-Fi router transmits at 2.4 GHz. Which of these is the same frequency?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">2,400,000 Hz</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">2,400 Hz</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">2,400,000,000 Hz</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">2,400,000,000,000 Hz</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>Giga means 10⁹, so 2.4 GHz is 2.4 × 1,000,000,000 = 2,400,000,000 Hz. 2,400,000 Hz is 2.4 MHz, which uses mega where giga was meant, 2,400 Hz is 2.4 kHz, and the largest number is 2.4 THz, a factor of a thousand too large.</div></div>
+<aside class="callout callout-try"><p class="callout-title"><span class="callout-kind">Try it</span> Read a charger</p><p>Find the label on a phone or laptop charger. Write down its output voltage and current, and multiply them to find the power in watts (P = VI). For example, 5 V at 2 A gives 5 × 2 = 10 W. Then work out what the charger would deliver in one hour at full power, in watt-hours.</p></aside>
+<div class="my-notes" data-stmt="A3.4.4" data-title="Analogue systems: quantities, units and multipliers"></div>
+<h3 id="A3.4.5" class="stmt"><span class="stmt-code">A3.4.5</span> Digital systems: bits, logic and memory</h3>
+<p>A digital system stores, processes and communicates information as <strong><a class="gl-link" href="#gl-binary">binary</a></strong>: numbers written with only the digits 0 and 1, each digit a <em>bit</em>. In a circuit, 1 is a <a class="gl-link" href="#gl-voltage">voltage</a> near the supply (HIGH, typically 5 V or 3.3 V) and 0 is near 0 V (LOW); anything between is read as one or the other, so <a class="gl-link" href="#gl-digital-signal">digital signals</a> shrug off noise. A 10-bit <a class="gl-link" href="#gl-analogue-to-digital-converter-adc">ADC</a> divides its range into 1,024 steps, reading 5 V to about 5 mV. Because the information is a pattern rather than a quantity, it can be stored, copied without loss, encrypted, transmitted and processed by rules that change with the program.</p>
+<p>Decisions are made by <strong><a class="gl-link" href="#gl-logic-gate">logic gates</a></strong>, circuits whose output is 1 or 0 according to a rule applied to their inputs; a <a class="gl-link" href="#gl-truth-table">truth table</a> lists the output for every combination.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 5: A3.4.5 Digital systems: bits, logic and memory"><table>
+<thead>
+<tr>
+<th>A</th>
+<th>B</th>
+<th>NOT A</th>
+<th>A AND B</th>
+<th>A OR B</th>
+<th>A NAND B</th>
+<th>A NOR B</th>
+<th>A XOR B</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody>
+</table></div>
+<p>AND gives 1 only when every input is 1; OR when at least one is; NOT inverts; NAND and NOR are AND and OR followed by NOT; XOR gives 1 only when the inputs differ. A seat-belt warning is an AND: the buzzer sounds when the seat <a class="gl-link" href="#gl-sensor">sensor</a> says <em>occupied</em> and the buckle sensor says <em>unfastened</em>. Gates combine into memory and processors; a <a class="gl-link" href="#gl-microcontroller">microcontroller</a> does in software what gates do in hardware. Switches show the same rules: two in series make AND, since both must close, and two in parallel make OR, since either will do.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 270" role="img" aria-label="The six logic gate symbols: AND, OR, XOR, NOT, NAND and NOR, each with a short statement of its rule. The NOT, NAND and NOR symbols have a small circle at the output">
+<g transform="translate(20,4) scale(1.0)"><path d="M30,12 H60 A28,28 0 0 1 60,68 H30 Z" class="d-line" stroke-width="2.0"/><line x1="8" y1="26" x2="30" y2="26" class="d-line" stroke-width="2.0"/><line x1="8" y1="54" x2="30" y2="54" class="d-line" stroke-width="2.0"/><line x1="88" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="80" y="100" class="d-head" text-anchor="middle">AND</text>
+<text x="80" y="118" class="d-small" text-anchor="middle">1 only if A and B are 1</text>
+<g transform="translate(180,4) scale(1.0)"><path d="M28,12 Q62,12 90,40 Q62,68 28,68 Q42,40 28,12 Z" class="d-line" stroke-width="2.0"/><line x1="8" y1="26" x2="33" y2="26" class="d-line" stroke-width="2.0"/><line x1="8" y1="54" x2="33" y2="54" class="d-line" stroke-width="2.0"/><line x1="90" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="100" class="d-head" text-anchor="middle">OR</text>
+<text x="240" y="118" class="d-small" text-anchor="middle">1 if A or B (or both) is 1</text>
+<g transform="translate(340,4) scale(1.0)"><path d="M34,12 Q66,12 92,40 Q66,68 34,68 Q48,40 34,12 Z" class="d-line" stroke-width="2.0"/><path d="M24,12 Q38,40 24,68" class="d-line" stroke-width="2.0"/><line x1="8" y1="26" x2="29" y2="26" class="d-line" stroke-width="2.0"/><line x1="8" y1="54" x2="29" y2="54" class="d-line" stroke-width="2.0"/><line x1="92" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="100" class="d-head" text-anchor="middle">XOR</text>
+<text x="400" y="118" class="d-small" text-anchor="middle">1 only if A and B differ</text>
+<g transform="translate(20,134) scale(1.0)"><polygon points="30,16 30,64 82,40" class="d-line" stroke-width="2.0"/><circle cx="86" cy="40" r="4" class="d-line" stroke-width="2.0"/><line x1="8" y1="40" x2="30" y2="40" class="d-line" stroke-width="2.0"/><line x1="90" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="80" y="230" class="d-head" text-anchor="middle">NOT</text>
+<text x="80" y="248" class="d-small" text-anchor="middle">inverts the input</text>
+<g transform="translate(180,134) scale(1.0)"><path d="M30,12 H60 A28,28 0 0 1 60,68 H30 Z" class="d-line" stroke-width="2.0"/><circle cx="92" cy="40" r="4" class="d-line" stroke-width="2.0"/><line x1="8" y1="26" x2="30" y2="26" class="d-line" stroke-width="2.0"/><line x1="8" y1="54" x2="30" y2="54" class="d-line" stroke-width="2.0"/><line x1="96" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="230" class="d-head" text-anchor="middle">NAND</text>
+<text x="240" y="248" class="d-small" text-anchor="middle">AND, then NOT</text>
+<g transform="translate(340,134) scale(1.0)"><path d="M28,12 Q62,12 90,40 Q62,68 28,68 Q42,40 28,12 Z" class="d-line" stroke-width="2.0"/><circle cx="94" cy="40" r="4" class="d-line" stroke-width="2.0"/><line x1="8" y1="26" x2="33" y2="26" class="d-line" stroke-width="2.0"/><line x1="8" y1="54" x2="33" y2="54" class="d-line" stroke-width="2.0"/><line x1="98" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="230" class="d-head" text-anchor="middle">NOR</text>
+<text x="400" y="248" class="d-small" text-anchor="middle">OR, then NOT</text>
+</svg><figcaption>The six logic gate symbols. A small circle at the output means the output is inverted.</figcaption></figure>
+<div class="widget" data-widget="logic-gates" data-tier="core" role="group" aria-labelledby="tool-06"><p class="widget-kicker" id="tool-06" role="heading" aria-level="4"><span class="tool-no">Tool 06</span> <span class="tool-name">Logic gates</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<p>Notice that NAND gives exactly the opposite of AND on every row, and NOR the opposite of OR.</p>
+<div class="quick-check" id="qc-9" data-check="qc-9" data-stmt="A3.4.5" role="group" aria-labelledby="qc-9-k"><p class="qc-kicker" id="qc-9-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.5</span></p><p class="qc-question">A gate gives output 0 for inputs A = 0, B = 0 and for A = 1, B = 1, but 1 for A = 0, B = 1 and for A = 1, B = 0. Which gate is it?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">OR</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">NAND</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">NOR</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">XOR</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>The output is 1 only when the inputs differ, which is XOR. OR would give 1 for A = 1, B = 1, NAND would give 1 for A = 0, B = 0, and NOR would also give 1 for A = 0, B = 0.</div></div>
+<div class="quick-check" id="qc-10" data-check="qc-10" data-stmt="A3.4.5" data-alt="1" hidden role="group" aria-labelledby="qc-10-k"><p class="qc-kicker" id="qc-10-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.5</span></p><p class="qc-question">Which statement describes how a digital circuit represents information?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">As a pattern of 1s and 0s, each a voltage near the supply or near zero.</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">As a voltage that varies smoothly, with a different meaning at every level it reaches.</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">As a count of the volts that the supply gives, read to the nearest millivolt each time.</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">As pulses of an exact size, so that any small drift in voltage changes the message.</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A digital system works in binary: a voltage near the supply is read as 1 and a voltage near zero as 0, and anything in between is read as one or the other. That is why small amounts of noise do not change the information, whereas a smoothly varying voltage is an analogue signal and would be changed by the same noise.</div></div>
+<aside class="callout callout-try"><p class="callout-title"><span class="callout-kind">Try it</span> Two switches, one light</p><p>Find a light at home that can be switched from two places, such as on a landing or in a hall. Test all four combinations of the two switches and write down whether the light is on or off. Compare your table with the truth tables above and name the gate it behaves like. Wired as two-way switches it may match the opposite of a gate in the table, XNOR, which is the opposite of XOR.</p></aside>
+<div class="my-notes" data-stmt="A3.4.5" data-title="Digital systems: bits, logic and memory"></div>
+<h3 id="A3.4.6" class="stmt"><span class="stmt-code">A3.4.6</span> Components and their purposes</h3>
+<p><strong><a class="gl-link" href="#gl-passive-component">Passive components</a></strong> cannot add energy to a signal or amplify it; they resist, store, connect or switch. <strong><a class="gl-link" href="#gl-active-component">Active components</a></strong> control one <a class="gl-link" href="#gl-current">current</a> with another, so they can switch, amplify and decide; they are the semiconductor devices, and a <a class="gl-link" href="#gl-diode">diode</a> cannot amplify but is grouped with them because it steers current. The table describes each component&rsquo;s symbol in words; the symbol sheet in A3.4.14 draws them, following the IEC convention of British and European diagrams, in which a <a class="gl-link" href="#gl-resistor">resistor</a> is a rectangle (American diagrams draw a zigzag).</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 6: A3.4.6 Components and their purposes"><table>
+<thead>
+<tr>
+<th>Component</th>
+<th>What it does</th>
+<th>Circuit symbol</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Resistor</strong></td>
+<td>Limits current or sets a voltage; value in ohms</td>
+<td>A small rectangle in the line</td>
+<td>Protecting an LED; setting gain</td>
+</tr>
+<tr>
+<td>Variable resistor (potentiometer)</td>
+<td>Resistance set by a sliding wiper</td>
+<td>A resistor with an arrow touching its side, or a diagonal arrow through it</td>
+<td>Volume control, dimmer, position input</td>
+</tr>
+<tr>
+<td><strong>Capacitor</strong></td>
+<td>Stores and releases charge; passes changing signals, blocks steady ones</td>
+<td>Two parallel plates; a + beside one plate if polarised (American diagrams curve it)</td>
+<td>Smoothing a supply, timing, filtering</td>
+</tr>
+<tr>
+<td>Switch</td>
+<td>Makes or breaks a circuit mechanically</td>
+<td>A hinged line bridging a gap between two contacts</td>
+<td>On/off control, limit switch</td>
+</tr>
+<tr>
+<td><strong>Relay</strong></td>
+<td>A coil closes contacts, so a small current switches a large, isolated circuit</td>
+<td>A rectangle (the coil) beside a switch, joined by a dashed line</td>
+<td>Mains heater switched by a low-voltage circuit</td>
+</tr>
+<tr>
+<td><strong>Diode</strong></td>
+<td>Conducts one way only, dropping about 0.7 V (silicon)</td>
+<td>A triangle pointing with conventional current, a bar across its tip</td>
+<td>Converting AC to DC; reverse-battery protection</td>
+</tr>
+<tr>
+<td><strong>Light-emitting diode (LED)</strong></td>
+<td>A diode that emits light when conducting; about 2 V red, about 3 V blue or white</td>
+<td>A diode with two short arrows pointing away</td>
+<td>Indicators, lighting, displays</td>
+</tr>
+<tr>
+<td><strong>Transistor</strong> (NPN)</td>
+<td>A small base current allows a much larger collector–emitter current: a switch or amplifier</td>
+<td>A circle with a vertical base bar and angled collector and emitter, the emitter arrow pointing out</td>
+<td>Switching a motor from a microcontroller pin</td>
+</tr>
+<tr>
+<td><strong>Integrated circuit (IC)</strong></td>
+<td>Many components on one silicon chip</td>
+<td>A rectangle with numbered pins</td>
+<td>Timers, op-amps, microcontrollers</td>
+</tr>
+</tbody>
+</table></div>
+<details class="widget-extra" data-widget-extra="active-passive-sorter"><summary><span class="tool-no">Tool 07</span> <span class="we-kind">Extra practice</span> <span class="we-name">Passive or active?</span><span class="we-purpose">Sort components into passive and active groups, with a reason for each</span></summary><div class="widget" data-widget="active-passive-sorter" data-tier="extra" role="group" aria-labelledby="tool-07"><p class="widget-kicker" id="tool-07" role="heading" aria-level="4"><span class="tool-no">Tool 07</span> <span class="tool-name">Passive or active?</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div></details>
+<div class="widget" data-widget="component-matcher" data-tier="core" role="group" aria-labelledby="tool-08"><p class="widget-kicker" id="tool-08" role="heading" aria-level="4"><span class="tool-no">Tool 08</span> <span class="tool-name">Which component?</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<p>Notice that the same few parts keep returning: the resistor limits, the <a class="gl-link" href="#gl-capacitor">capacitor</a> smooths, the diode steers and the <a class="gl-link" href="#gl-transistor">transistor</a> switches. Most circuits are those four jobs combined.</p>
+<div class="quick-check" id="qc-11" data-check="qc-11" data-stmt="A3.4.6" role="group" aria-labelledby="qc-11-k"><p class="qc-kicker" id="qc-11-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.6</span></p><p class="qc-question">Which pairing of a component and its purpose is correct?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Resistor: stores charge until it is needed</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Diode: amplifies a small signal</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Relay: lets current flow freely in both directions without control</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">Capacitor: stores charge, for example to smooth a supply</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A capacitor stores and releases charge. A resistor opposes current instead of storing it, a diode steers current one way and cannot amplify, and a relay is a switch operated by a coil, so it controls the flow of current.</div></div>
+<div class="quick-check" id="qc-12" data-check="qc-12" data-stmt="A3.4.6" data-alt="1" hidden role="group" aria-labelledby="qc-12-k"><p class="qc-kicker" id="qc-12-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.6</span></p><p class="qc-question">A user may fit the battery of a handheld product the wrong way round. Which component, placed in series with the supply, stops current flowing and so protects the circuit?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Capacitor</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Resistor</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Relay</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">Diode</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A diode conducts in one direction only, so a reversed battery cannot drive current through the circuit. A resistor only limits current in either direction, a capacitor blocks steady current whichever way the battery is fitted and would stop the product working at all, and a relay is a switch operated by a coil.</div></div>
+<div class="my-notes" data-stmt="A3.4.6" data-title="Components and their purposes"></div>
+<h3 id="A3.4.7" class="stmt"><span class="stmt-code">A3.4.7</span> Input devices</h3>
+<p>An input device turns a change in the world into an electrical signal. A <strong><a class="gl-link" href="#gl-sensor">sensor</a></strong> does so automatically; a switch needs a hand or a mechanical event. Both are <strong><a class="gl-link" href="#gl-transducer">transducers</a></strong>, devices that change energy from one form to another. Digital inputs give two states; analogue inputs give a varying <a class="gl-link" href="#gl-voltage">voltage</a> that needs an <a class="gl-link" href="#gl-analogue-to-digital-converter-adc">ADC</a> or <a class="gl-link" href="#gl-comparator">comparator</a> before a digital processor can use it.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 7: A3.4.7 Input devices"><table>
+<thead>
+<tr>
+<th>Input device</th>
+<th>Detects</th>
+<th>Signal</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Push, toggle, reed or microswitch</td>
+<td>Touch, position, a lid closing, a magnet nearby</td>
+<td>Digital</td>
+<td>Power button, door-closed detection</td>
+</tr>
+<tr>
+<td><strong>Light-dependent resistor (LDR)</strong></td>
+<td>Light level: resistance falls as light increases</td>
+<td>Analogue</td>
+<td>Dusk-to-dawn lighting, screen brightness</td>
+</tr>
+<tr>
+<td><strong>Thermistor</strong></td>
+<td>Temperature: the common NTC type falls in resistance as it warms</td>
+<td>Analogue</td>
+<td>Thermostats, battery protection</td>
+</tr>
+<tr>
+<td>Humidity sensor</td>
+<td>Water vapour in the air</td>
+<td>Analogue or digital</td>
+<td>Greenhouses, tumble dryers</td>
+</tr>
+<tr>
+<td>Microphone</td>
+<td>Sound pressure</td>
+<td>Analogue</td>
+<td>Voice control, baby monitors</td>
+</tr>
+<tr>
+<td>Passive infrared (PIR) sensor</td>
+<td>Movement of a warm body</td>
+<td>Digital</td>
+<td>Security lights, automatic doors</td>
+</tr>
+</tbody>
+</table></div>
+<p>An <a class="gl-link" href="#gl-light-dependent-resistor-ldr">LDR</a> or <a class="gl-link" href="#gl-thermistor">thermistor</a> changes its <a class="gl-link" href="#gl-resistance">resistance</a>, not its voltage, and a processor reads only voltages. The <strong><a class="gl-link" href="#gl-potential-divider">potential divider</a></strong> solves this: the sensor and a fixed <a class="gl-link" href="#gl-resistor">resistor</a> are connected in series across the supply, and the voltage at their junction shifts as the sensor&rsquo;s resistance changes, rising when the sensor&rsquo;s share of the total resistance falls. That junction voltage is the <a class="gl-link" href="#gl-analogue-signal">analogue signal</a> the process stage reads. B3.4 works out its value from V = IR and series resistance.</p>
+<figure class="video" data-video="o026ncyAxNE" data-caption="A3.4.7 and A3.4.8 Input components and processing devices · Aaron Thompson"><div class="video-frame"><iframe src="https://www.youtube-nocookie.com/embed/o026ncyAxNE" title="A3.4.7 and A3.4.8 Input components and processing devices · Aaron Thompson" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Video: A3.4.7 and A3.4.8 Input components and processing devices · Aaron Thompson · <a href="https://www.youtube.com/watch?v=o026ncyAxNE" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure>
+
+<div class="quick-check" id="qc-13" data-check="qc-13" data-stmt="A3.4.7" role="group" aria-labelledby="qc-13-k"><p class="qc-kicker" id="qc-13-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.7</span></p><p class="qc-question">A fixed resistor is wired from the positive supply to a junction, and an LDR from the junction to 0 V. The room gets darker. What happens to the voltage at the junction?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">It rises, because the LDR’s resistance rises and it takes a larger share of the supply</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">It falls, because less light reaching the LDR means less voltage across the whole circuit</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">It stays the same, because the fixed resistor does not change and so cannot alter the division</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">It drops to 0 V, because in the dark the LDR stops conducting and no current can flow</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>In the dark the LDR’s resistance rises, and in a divider the larger resistance takes the larger share of the supply voltage, so the junction voltage rises. Light does not carry voltage, and the fixed resistor’s value does not change the fact that the sharing changes. Even if the LDR stopped conducting, no current would flow through the fixed resistor, so the junction would rise towards the supply voltage, not fall to 0 V.</div></div>
+<div class="quick-check" id="qc-14" data-check="qc-14" data-stmt="A3.4.7" data-alt="1" hidden role="group" aria-labelledby="qc-14-k"><p class="qc-kicker" id="qc-14-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.7</span></p><p class="qc-question">A greenhouse controller must switch a fan on when the air gets hot. Which input device gives it a signal that follows the temperature?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Light-dependent resistor</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Reed switch</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Microphone</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">Thermistor</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A thermistor&rsquo;s resistance changes with temperature, so with a fixed resistor it gives a voltage the controller can read. An LDR responds to light, a reed switch to a nearby magnet and a microphone to sound.</div></div>
+<div class="my-notes" data-stmt="A3.4.7" data-title="Input devices"></div>
+<h3 id="A3.4.8" class="stmt"><span class="stmt-code">A3.4.8</span> Processing devices: signal conditioning and program control</h3>
+<p>A processing device takes the signal from an input and produces the signal that drives an output, and the guide asks you to compare the analogue and digital ways of doing it.</p>
+<p>Analogue processing is <strong><a class="gl-link" href="#gl-signal-conditioning">signal conditioning</a></strong>: changing the shape, size or timing of a continuously varying signal so that it is fit for the next stage. It may amplify a weak microphone signal, filter out noise, compare a <a class="gl-link" href="#gl-sensor">sensor</a> <a class="gl-link" href="#gl-voltage">voltage</a> with a reference, or time a delay with a <a class="gl-link" href="#gl-resistor">resistor</a> and <a class="gl-link" href="#gl-capacitor">capacitor</a>; the op-amp (A3.4.12) and the 555 timer, introduced by Signetics in 1972, are the classic chips. The behaviour is fixed by the components and their values: change the rule and you change the hardware.</p>
+<p>Digital processing is <strong><a class="gl-link" href="#gl-program-control">program control</a></strong>: a processor runs a stored program that reads inputs as numbers, applies rules and sets outputs. A few <a class="gl-link" href="#gl-logic-gate">logic gates</a> will do for a simple product; anything more uses a programmed chip. The rule lives in software, so it can be as complex as the designer likes, can combine many inputs, can be timed and sequenced, and can be changed after the product has shipped without touching a component.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 8: A3.4.8 Processing devices: signal conditioning and program control"><table>
+<thead>
+<tr>
+<td></td>
+<th>Signal conditioning (analogue)</th>
+<th>Program control (digital)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What it does</td>
+<td>Amplifies, filters, compares or times a varying signal</td>
+<td>Executes stored instructions on numerical values</td>
+</tr>
+<tr>
+<td>Set by</td>
+<td>Component values (resistors, capacitors)</td>
+<td>A program loaded into memory</td>
+</tr>
+<tr>
+<td>Strengths</td>
+<td>Fast, simple, cheap for one job; no conversion needed</td>
+<td>Flexible, complex rules, reprogrammable, repeatable</td>
+</tr>
+<tr>
+<td>Weaknesses</td>
+<td>One fixed rule; drifts with tolerance and temperature</td>
+<td>Needs an ADC for analogue inputs; power, cost and complexity for simple jobs</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>Op-amp amplifying a microphone; comparator tripping a fan</td>
+<td>Microcontroller running a washing-machine programme</td>
+</tr>
+</tbody>
+</table></div>
+<p>Most products use both: signal conditioning to make a sensor&rsquo;s output clean and large enough to measure, then program control to decide what to do with it.</p>
+<div class="quick-check" id="qc-15" data-check="qc-15" data-stmt="A3.4.8" role="group" aria-labelledby="qc-15-k"><p class="qc-kicker" id="qc-15-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.8</span></p><p class="qc-question">Which task is best handled by signal conditioning rather than program control?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Choosing between twenty washing programmes from stored rules</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">B</span><span class="qc-text">Boosting a few-millivolt microphone signal before an ADC</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Logging a temperature once a minute for a week</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">Changing a product’s behaviour with a software update after it is sold</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>Amplifying a small, continuously varying signal is analogue work done by components such as an op-amp. Choosing between programmes, logging and being updatable are all things a stored program does.</div></div>
+<div class="quick-check" id="qc-16" data-check="qc-16" data-stmt="A3.4.8" data-alt="1" hidden role="group" aria-labelledby="qc-16-k"><p class="qc-kicker" id="qc-16-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.8</span></p><p class="qc-question">A designer wants the rule that controls a heater to be changeable after the product has been sold, without touching any component. Which type of processing should be used, and why?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Signal conditioning, because the rule is set by component values and can be updated by software</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Signal conditioning, because it can be reprogrammed by changing the resistors</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">Program control, because the rule is stored as software and can be changed</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">Program control, because it does not need an ADC for analogue inputs</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>In program control the rule lives in software, so loading a new program changes the behaviour. In signal conditioning the rule is fixed by the components, so changing it means changing hardware. Program control does need an ADC to read an analogue input, so that is not a reason for choosing it.</div></div>
+<div class="my-notes" data-stmt="A3.4.8" data-title="Processing devices: signal conditioning and program control"></div>
+<h3 id="A3.4.9" class="stmt"><span class="stmt-code">A3.4.9</span> Control circuits and the microcontroller as a PIC</h3>
+<p><a class="gl-link" href="#gl-program-control">Program control</a> is carried out by a <strong><a class="gl-link" href="#gl-microcontroller">microcontroller</a></strong>, which the guide describes as a <strong><a class="gl-link" href="#gl-programmable-integrated-circuit-pic">programmable integrated circuit (PIC)</a></strong>: one chip containing a processor, memory for its program and data, and input and output pins, that can be loaded with software to do many different processing jobs. Its program, the firmware, runs in a loop, reading inputs, applying rules and setting outputs thousands of times a second. Digital pins read or output HIGH or LOW, analogue pins feed the built-in <a class="gl-link" href="#gl-analogue-to-digital-converter-adc">ADC</a>, <a class="gl-link" href="#gl-pulse-width-modulation-pwm">PWM</a> pins set an <a class="gl-link" href="#gl-light-emitting-diode-led">LED</a>&rsquo;s brightness or a motor&rsquo;s speed, and serial pins talk to other chips.</p>
+<p>The Arduino Uno (2010) carries an ATmega328P at 16 MHz with 14 digital pins and 6 analogue inputs; a micro:bit carries a Nordic chip with Bluetooth built in. Loading different software into the same chip gives a different product, which is why one microcontroller family serves toys, thermostats and washing machines. The software is written and compiled on a computer, then sent through a programmer or USB lead into the chip&rsquo;s program memory, which keeps it when the power is off. One chip in place of many fixed parts means fewer components and simpler assembly.</p>
+<p>(PIC is also Microchip Technology&rsquo;s trade name for its microcontrollers; here it means programmable integrated circuit.)</p>
+<p>A <strong><a class="gl-link" href="#gl-control-circuit">control circuit</a></strong> is a processing stage that monitors a quantity and keeps it where the designer wants it. The simplest compares the input with a <em><a class="gl-link" href="#gl-set-point">set point</a></em> and switches the output on or off: a fridge compressor runs while the cabinet is above the set point. Doing this in software rather than fixed hardware means the rule can be timed, combined with other inputs or updated after the product has shipped without touching a component; one washing-machine chassis can offer twenty programmes.</p>
+<div class="quick-check" id="qc-17" data-check="qc-17" data-stmt="A3.4.9" role="group" aria-labelledby="qc-17-k"><p class="qc-kicker" id="qc-17-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.9</span></p><p class="qc-question">A toy robot and a smart thermostat use the same microcontroller chip. What mainly makes the two products behave differently?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">The clock speed the chip runs at, which sets how fast it responds</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">The thickness of the casing and the type of packaging each is sold in</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">The program in the chip and the sensors and outputs connected to it</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">The supply voltage, which changes what the chip is able to compute</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>One microcontroller family serves many products because software decides what it does with its inputs and outputs. Clock speed and supply voltage do not decide what the product does, and casing and packaging do not affect behaviour.</div></div>
+<div class="quick-check" id="qc-18" data-check="qc-18" data-stmt="A3.4.9" data-alt="1" hidden role="group" aria-labelledby="qc-18-k"><p class="qc-kicker" id="qc-18-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.9</span></p><p class="qc-question">What does a microcontroller contain on its single chip?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">A processor only, with memory and pins added as separate chips</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Only memory, which stores the program of another chip</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">A sensor and a motor, so that it can sense and move</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">A processor, memory and input and output pins</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A microcontroller combines a processor, memory and input and output pins on one chip, and loading software into it gives it a job. The other options describe a processor without the rest, memory alone, or sensing and moving parts, which are input and output devices.</div></div>
+<div class="my-notes" data-stmt="A3.4.9" data-title="Control circuits and the microcontroller as a PIC"></div>
+<h3 id="A3.4.10" class="stmt"><span class="stmt-code">A3.4.10</span> Output devices</h3>
+<p>An output device turns the processed signal back into something in the world: light, sound, movement, heat or a display. An output that produces movement is an <strong><a class="gl-link" href="#gl-actuator">actuator</a></strong>. The guide restricts the output components you need to twelve, and the table takes them in the guide&rsquo;s order, saying for each whether it is driven as an analogue (variable) or a digital (two-state) output.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 9: A3.4.10 Output devices"><table>
+<thead>
+<tr>
+<th>Output component</th>
+<th>What it produces</th>
+<th>Analogue or digital</th>
+<th>Typical use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Motor</strong></td>
+<td>Rotary motion; a servo gives a set angle, a stepper a fixed step</td>
+<td>Analogue (speed follows voltage) or digital (stepper, on/off)</td>
+<td>Fans, toys, robot wheels, camera lens focus</td>
+</tr>
+<tr>
+<td><strong>Haptic device</strong></td>
+<td>Touch feedback: a vibration or a force the user feels</td>
+<td>Analogue (strength varies) or digital (on/off pulse)</td>
+<td>Phone vibration, game controller rumble, touchscreen clicks</td>
+</tr>
+<tr>
+<td><strong>Buzzer</strong></td>
+<td>A single fixed tone</td>
+<td>Digital</td>
+<td>Alarms, confirmation beeps</td>
+</tr>
+<tr>
+<td><strong>Speaker</strong></td>
+<td>Sound that follows the signal: speech, music, any tone</td>
+<td>Analogue</td>
+<td>Radios, phones, warnings in speech</td>
+</tr>
+<tr>
+<td><strong>Headphones</strong></td>
+<td>Sound delivered to one listener&rsquo;s ears</td>
+<td>Analogue</td>
+<td>Personal audio, hearing aids</td>
+</tr>
+<tr>
+<td><strong>Printer</strong></td>
+<td>A permanent image on paper</td>
+<td>Digital (dots on or off)</td>
+<td>Receipts, labels, documents</td>
+</tr>
+<tr>
+<td><strong>Light</strong> (lamp)</td>
+<td>Illumination</td>
+<td>Analogue (dimmable) or digital (on/off)</td>
+<td>Room and task lighting, torches</td>
+</tr>
+<tr>
+<td><strong>Plotter</strong></td>
+<td>A line drawing made by a moving pen or cutter</td>
+<td>Digital (steps) with analogue positioning</td>
+<td>Vinyl cutters, large technical drawings</td>
+</tr>
+<tr>
+<td><strong>Relay</strong></td>
+<td>A switched contact that controls a separate, larger circuit</td>
+<td>Digital</td>
+<td>Switching mains heaters or motors from a low-voltage circuit</td>
+</tr>
+<tr>
+<td><strong>Braille display</strong></td>
+<td>A row of pins that rise and fall to form braille characters</td>
+<td>Digital (each pin up or down)</td>
+<td>Reading text for blind and partially sighted users</td>
+</tr>
+<tr>
+<td><strong>Light-emitting diode (LED)</strong></td>
+<td>A point of light, in one colour or RGB</td>
+<td>Digital (on/off) or analogue-seeming by PWM</td>
+<td>Indicators, status lights, displays</td>
+</tr>
+<tr>
+<td><strong>Liquid crystal display (LCD)</strong></td>
+<td>Characters or images on a flat screen</td>
+<td>Digital (each segment or pixel on or off)</td>
+<td>Calculators, appliance panels, dashboards</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong><a class="gl-link" href="#gl-pulse-width-modulation-pwm">Pulse-width modulation (PWM)</a></strong> blurs the division: it switches a digital output on and off hundreds or thousands of times a second and varies the fraction of each cycle spent on; an <a class="gl-link" href="#gl-light-emitting-diode-led">LED</a> driven this way looks dimmer, and a motor runs more slowly, in proportion to that fraction, so a <a class="gl-link" href="#gl-microcontroller">microcontroller</a> can drive analogue-seeming outputs without a DAC.</p>
+<p>Outputs also need power. A microcontroller pin supplies at most a few tens of milliamps at 3.3 V or 5 V, enough for an LED but not for a motor, a <a class="gl-link" href="#gl-relay">relay</a> coil or a heater, so the pin drives a <a class="gl-link" href="#gl-transistor">transistor</a> that switches the larger <a class="gl-link" href="#gl-current">current</a> from the supply; for mains or high-current loads the transistor operates a relay, whose contacts keep the dangerous circuit separate from the low-voltage one.</p>
+<div class="quick-check" id="qc-19" data-check="qc-19" data-stmt="A3.4.10" role="group" aria-labelledby="qc-19-k"><p class="qc-kicker" id="qc-19-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.10</span></p><p class="qc-question">A note-taking device must show text in a form that a deaf-blind user can read by touch. Which output component should it use?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">Braille display</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Liquid crystal display</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Speaker</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">Buzzer</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A braille display raises and lowers pins to form braille characters that are read by touch. A liquid crystal display is read by sight, and a speaker or buzzer is heard, so none of them reaches a user who can neither see nor hear.</div></div>
+<div class="quick-check" id="qc-20" data-check="qc-20" data-stmt="A3.4.10" data-alt="1" hidden role="group" aria-labelledby="qc-20-k"><p class="qc-kicker" id="qc-20-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.10</span></p><p class="qc-question">A designer wants to vary the brightness of an LED from a digital pin without a DAC. Which method does this?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Connecting a relay in series with the LED so that its contacts pass less current</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Raising the supply voltage to the pin in steps until the LED glows brighter</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Placing a larger resistor in series so the LED glows at half power</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">Pulse-width modulation, varying the on-time of a fast-switched pin</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>PWM switches the pin fast enough that the eye sees an average, so a longer on-time looks brighter. A relay only switches on or off, a digital pin gives only its fixed high or low voltage and cannot step its own supply, and raising the supply risks damaging the chip and the LED, and a larger resistor dims the LED by a fixed amount but cannot vary it under program control.</div></div>
+<div class="my-notes" data-stmt="A3.4.10" data-title="Output devices"></div>
+<h3 id="A3.4.11" class="stmt"><span class="stmt-code">A3.4.11</span> Feedback: open-loop and closed-loop systems</h3>
+<p>An <strong><a class="gl-link" href="#gl-open-loop-system">open-loop system</a></strong> acts on its input and never checks the result: a toaster browns for the time on its dial whether the bread is thick or thin. A <strong><a class="gl-link" href="#gl-closed-loop-system">closed-loop system</a></strong> feeds a measurement of its output back to the process stage, compares it with the <a class="gl-link" href="#gl-set-point">set point</a> and adjusts, repeating until the difference, the <em>error</em>, is as small as it can make it; because the correction opposes the error, this is negative feedback.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table 10: A3.4.11 Feedback: open-loop and closed-loop systems"><table>
+<thead>
+<tr>
+<td></td>
+<th>Open loop</th>
+<th>Closed loop</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Measures its own output</td>
+<td>No</td>
+<td>Yes, through a sensor</td>
+</tr>
+<tr>
+<td>Copes with disturbances</td>
+<td>No: a draught, a heavier load or a worn part changes the result</td>
+<td>Yes: the error is detected and corrected</td>
+</tr>
+<tr>
+<td>Complexity and cost</td>
+<td>Lower: fewer components, nothing to calibrate</td>
+<td>Higher: a sensor, a comparison stage, sometimes tuning to avoid oscillation</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>Timer toaster, basic microwave, manual dimmer</td>
+<td>Thermostat, cruise control, camera autofocus</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 326" role="img" aria-label="Two block diagrams. Open loop: a dial sets a timer that switches a heating element, with nothing measuring the result. Closed loop: a set point and a measured temperature are compared, the difference goes to a controller that drives a boiler, and a temperature sensor feeds the measurement back to the comparison">
+<text x="10" y="20" class="d-head" text-anchor="start">Open loop: a toaster</text>
+<rect x="10" y="32" width="100" height="50" rx="6" class="d-surface2"/><rect x="10" y="32" width="100" height="50" rx="6" class="d-line" stroke-width="2"/><text x="60" y="54" class="d-small" text-anchor="middle">Dial</text><text x="60" y="70" class="d-small" text-anchor="middle">(time set)</text>
+<rect x="165" y="32" width="100" height="50" rx="6" class="d-surface2"/><rect x="165" y="32" width="100" height="50" rx="6" class="d-line" stroke-width="2"/><text x="215" y="54" class="d-small" text-anchor="middle">Timer</text><text x="215" y="70" class="d-small" text-anchor="middle">and switch</text>
+<rect x="320" y="32" width="100" height="50" rx="6" class="d-surface2"/><rect x="320" y="32" width="100" height="50" rx="6" class="d-line" stroke-width="2"/><text x="370" y="54" class="d-small" text-anchor="middle">Heating</text><text x="370" y="70" class="d-small" text-anchor="middle">element</text>
+<line x1="112" y1="57" x2="155.8" y2="57" class="d-line" stroke-width="2.5"/><polygon points="163,57 154,61 154,53" class="d-ink"/>
+<line x1="267" y1="57" x2="310.8" y2="57" class="d-line" stroke-width="2.5"/><polygon points="318,57 309,61 309,53" class="d-ink"/>
+<text x="10" y="112" class="d-small" text-anchor="start">Nothing measures the toast, so the result is never checked.</text>
+<text x="10" y="148" class="d-head" text-anchor="start">Closed loop: a thermostat</text>
+<rect x="10" y="162" width="90" height="50" rx="6" class="d-surface2"/><rect x="10" y="162" width="90" height="50" rx="6" class="d-line" stroke-width="2"/><text x="55" y="184" class="d-small" text-anchor="middle">Set point</text><text x="55" y="200" class="d-small" text-anchor="middle">(target)</text>
+<circle cx="150" cy="187" r="16" class="d-surface"/><circle cx="150" cy="187" r="16" class="d-line" stroke-width="2"/>
+<rect x="195" y="162" width="90" height="50" rx="6" class="d-surface2"/><rect x="195" y="162" width="90" height="50" rx="6" class="d-line" stroke-width="2"/><text x="240" y="192" class="d-small" text-anchor="middle">Controller</text>
+<rect x="330" y="162" width="100" height="50" rx="6" class="d-surface2"/><rect x="330" y="162" width="100" height="50" rx="6" class="d-line" stroke-width="2"/><text x="380" y="184" class="d-small" text-anchor="middle">Boiler</text><text x="380" y="200" class="d-small" text-anchor="middle">and radiators</text>
+<line x1="102" y1="187" x2="124.8" y2="187" class="d-line" stroke-width="2.5"/><polygon points="132,187 123,191.1 123,182.9" class="d-ink"/>
+<line x1="168" y1="187" x2="185.8" y2="187" class="d-line" stroke-width="2.5"/><polygon points="193,187 184,191.1 184,182.9" class="d-ink"/>
+<line x1="287" y1="187" x2="320.8" y2="187" class="d-line" stroke-width="2.5"/><polygon points="328,187 319,191.1 319,182.9" class="d-ink"/>
+<text x="114" y="180" class="d-text" text-anchor="middle">+</text>
+<text x="168" y="214" class="d-text" text-anchor="start">−</text>
+<text x="150" y="166" class="d-small" text-anchor="middle">error</text>
+<path d="M380,212 V262 H150 V205" class="d-warm-line" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polygon points="150,205 143,218 157,218" style="fill:var(--studied)"/>
+<rect x="180" y="246" width="150" height="34" rx="6" class="d-warm"/><rect x="180" y="246" width="150" height="34" rx="6" class="d-line" stroke-width="2"/><text x="255" y="268" class="d-small" text-anchor="middle">Temperature sensor</text>
+<text x="10" y="300" class="d-small" text-anchor="start">The difference, the error, tells the controller what to do.</text>
+<text x="10" y="316" class="d-small" text-anchor="start">At the circle the measured value is subtracted from the set point.</text>
+</svg><figcaption>An open-loop toaster and a closed-loop thermostat. Only the closed loop measures its output and returns the measurement.</figcaption></figure>
+<p>Feedback lets a system monitor an environment and respond only when needed. A heating thermostat does nothing while the room is at temperature; when an open window drops the temperature below the set point the boiler fires, and when the set point is regained it stops. Designers add a small dead band, or <em>hysteresis</em>, so that the output does not chatter on and off around the threshold. The trade-off is cost and complexity against accuracy and safety: a kettle that senses boiling costs more, and nobody wants the one that does not.</p>
+<div class="widget" data-widget="loop-sorter" data-tier="core" role="group" aria-labelledby="tool-09"><p class="widget-kicker" id="tool-09" role="heading" aria-level="4"><span class="tool-no">Tool 09</span> <span class="tool-name">Open or closed loop?</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<p>Notice that every closed-loop example has a <a class="gl-link" href="#gl-sensor">sensor</a> that measures the thing the system is trying to control, not just something that starts it.</p>
+<div class="quick-check" id="qc-21" data-check="qc-21" data-stmt="A3.4.11" role="group" aria-labelledby="qc-21-k"><p class="qc-kicker" id="qc-21-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.11</span></p><p class="qc-question">A fan heater has three power settings chosen by the user and nothing else. Which change turns it into a closed-loop system?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Replace the heating element with a larger one that reaches the heat faster</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">B</span><span class="qc-text">Add a temperature sensor whose signal is compared with the set temperature</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Add a timer that switches it off after one hour whatever the room temperature</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">Add a knob that lets the user choose the power more finely than three steps</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>Only a sensor that measures the result and returns it to the controller creates feedback. A bigger element, a timer and a finer knob still act without checking the temperature.</div></div>
+<div class="quick-check" id="qc-22" data-check="qc-22" data-stmt="A3.4.11" data-alt="1" hidden role="group" aria-labelledby="qc-22-k"><p class="qc-kicker" id="qc-22-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.11</span></p><p class="qc-question">A car&rsquo;s cruise control measures the speed of the car and adjusts the throttle when it differs from the speed the driver set. What is the purpose of feedback in this system?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">To let the driver choose the target speed, which the cruise control then tries to hold</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">To make the car go faster up hills without any extra fuel being burned</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">To return a measurement so any difference from the set speed can be corrected</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">To switch the system off as soon as the driver touches the brake pedal</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>In a closed-loop system the sensor&rsquo;s measurement is fed back to the process stage, which compares it with the set point and corrects the error, for example on a hill. Choosing the target is an input, feedback does not save fuel, and switching off on braking is a separate function.</div></div>
+<div class="my-notes" data-stmt="A3.4.11" data-title="Feedback: open-loop and closed-loop systems"></div>
+<h3 id="A3.4.12" class="stmt"><span class="stmt-code">A3.4.12</span> Operational amplifiers</h3>
+<p>An <strong><a class="gl-link" href="#gl-operational-amplifier-op-amp">operational amplifier</a></strong>, or op-amp, is a <a class="gl-link" href="#gl-voltage">voltage</a> amplifier with very high gain, two inputs and one output. Its output is the difference between the voltages at the non-inverting (+) and inverting (−) inputs, multiplied by the gain. Its symbol is a triangle with the inputs on its flat side and the output at its point.</p>
+<p>Left to itself an op-amp&rsquo;s gain is enormous, typically well over 100,000, too much for faithful amplification but exactly right for a <strong><a class="gl-link" href="#gl-comparator">comparator</a></strong>: with a <a class="gl-link" href="#gl-sensor">sensor</a> voltage on one input and a reference on the other, the output swings to the positive supply when the + input is higher and to the negative supply, or 0 V, when it is lower. It turns an <a class="gl-link" href="#gl-analogue-signal">analogue signal</a> into a digital decision: a <a class="gl-link" href="#gl-thermistor">thermistor</a>&rsquo;s <a class="gl-link" href="#gl-potential-divider">potential divider</a> on one input, a potentiometer setting the trip temperature on the other, and the output switches a fan.</p>
+<p>Feeding part of the output back to the inverting input through <a class="gl-link" href="#gl-resistor">resistors</a> applies negative feedback and brings the gain under control, so the op-amp becomes a signal amplifier whose gain is set by the ratio of two resistors. This is its commonest application: a sensor&rsquo;s output is often a few millivolts, too small for an <a class="gl-link" href="#gl-analogue-to-digital-converter-adc">ADC</a> to read with any precision, and an op-amp amplifier raises it to a usable level.</p>
+<p>The guide&rsquo;s example is the internet of things (IoT) home appliance: in a smart thermostat, air-quality monitor or connected washing machine, op-amps amplify the tiny signals from temperature, humidity, gas and <a class="gl-link" href="#gl-current">current</a> sensors before a <a class="gl-link" href="#gl-microcontroller">microcontroller</a> digitises them and sends the readings to a phone or a server. With <a class="gl-link" href="#gl-capacitor">capacitors</a> in the feedback path the op-amp becomes a filter or an oscillator. The µA741, designed by David Fullagar at Fairchild Semiconductor in 1968, is still manufactured.</p>
+<div class="quick-check" id="qc-23" data-check="qc-23" data-stmt="A3.4.12" role="group" aria-labelledby="qc-23-k"><p class="qc-kicker" id="qc-23-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.12</span></p><p class="qc-question">An op-amp with no feedback is powered between 0 V and +5 V. Its + input is at 3.0 V and its − input is at 2.2 V. What is the output?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">About +5 V, the positive supply</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">About 0.8 V, the difference of the inputs</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">About 2.6 V, the average of the inputs</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">About 0 V, because the inputs are close</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>With no feedback the very high gain drives the output to a supply limit, and because the + input is higher the output goes to the positive supply. The difference of 0.8 V is multiplied by the gain, not passed on, and an average or zero output is not what a comparator does.</div></div>
+<div class="quick-check" id="qc-24" data-check="qc-24" data-stmt="A3.4.12" data-alt="1" hidden role="group" aria-labelledby="qc-24-k"><p class="qc-kicker" id="qc-24-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.12</span></p><p class="qc-question">A sensor&rsquo;s output is only a few millivolts, too small for an ADC to measure precisely. Which op-amp arrangement raises it to a usable level?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">No feedback, so that the output swings to a supply rail</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">B</span><span class="qc-text">Part of the output fed back to the inverting input through resistors</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Both inputs joined to the same point on the sensor, so they see the same voltage</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">The op-amp replaced by a second comparator that doubles the sensor voltage</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>Negative feedback through resistors brings the gain under control, so the op-amp becomes a signal amplifier. With no feedback it acts as a comparator and the output swings to a rail; a second comparator also gives only high or low, not a doubled voltage; and with both inputs at the same point there is no difference to amplify.</div></div>
+<div class="my-notes" data-stmt="A3.4.12" data-title="Operational amplifiers"></div>
+<h3 id="A3.4.13" class="stmt"><span class="stmt-code">A3.4.13</span> Embedded systems</h3>
+<p>An <strong><a class="gl-link" href="#gl-embedded-system">embedded system</a></strong> is a computer built into a product to do one job, unlike a general-purpose computer. It is usually a <a class="gl-link" href="#gl-microcontroller">microcontroller</a> with its firmware, <a class="gl-link" href="#gl-sensor">sensors</a> and <a class="gl-link" href="#gl-actuator">actuators</a>, running whenever the product is on and responding in real time; a washing machine, a fitness tracker and each of a car&rsquo;s dozens of control units are examples.</p>
+<p>They rarely work alone. Embedded systems communicate over wired links such as USB, the I²C and SPI buses inside a device and the CAN bus that joins a car&rsquo;s control units, and over wireless links such as Bluetooth, Wi-Fi, Zigbee and mobile networks. A product whose embedded system talks to the internet is part of the Internet of Things, and communication lets digital systems share one task: a smart thermostat senses, a server learns the household&rsquo;s pattern, a phone displays and commands.</p>
+<p>Embedding a system adds functions no mechanism could provide, saves energy by running only when needed and automates what a user once did by hand. It also adds obligations: software must be kept secure, communications protected and the product supported for a reasonable life, because a connected product whose servers are switched off loses the features it was bought for. The Nest case study shows both sides.</p>
+<div class="quick-check" id="qc-25" data-check="qc-25" data-stmt="A3.4.13" role="group" aria-labelledby="qc-25-k"><p class="qc-kicker" id="qc-25-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.13</span></p><p class="qc-question">Which of these is an embedded system?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">A tablet that runs apps the user chooses to install and has a battery inside</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">B</span><span class="qc-text">A microcontroller running one program in a smart doorbell</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">A desktop computer with a processor and memory used for office work</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">A laptop with its own processor and memory, used for editing video</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>An embedded system is a computer built into a product to do one dedicated job. The tablet, desktop and laptop are general-purpose computers whose function the user decides.</div></div>
+<div class="quick-check" id="qc-26" data-check="qc-26" data-stmt="A3.4.13" data-alt="1" hidden role="group" aria-labelledby="qc-26-k"><p class="qc-kicker" id="qc-26-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.13</span></p><p class="qc-question">A coffee machine&rsquo;s microcontroller runs a fixed program that heats the water, times the brew and switches the machine off. What does the embedded system add to this product?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">A</span><span class="qc-text">Automation and efficiency: it does steps the user would otherwise do by hand</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">The ability to run whichever software the user chooses to install, as a laptop would</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">A replacement for all of the machine&rsquo;s mechanical parts, such as the pump and heater</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">A way to store the user&rsquo;s files and photographs on the machine itself</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>An embedded system is a computer built into a product to do one dedicated job, and it augments the product by automating steps and saving energy. A general-purpose computer is the one that runs software the user installs, an embedded system does not remove the need for mechanical parts, and file storage is not its role.</div></div>
+<div class="my-notes" data-stmt="A3.4.13" data-title="Embedded systems"></div>
+<h3 id="A3.4.14" class="stmt"><span class="stmt-code">A3.4.14</span> Circuit diagrams</h3>
+<p>A <strong><a class="gl-link" href="#gl-circuit-diagram">circuit diagram</a></strong>, or schematic, shows which components a circuit contains and how they are connected, using standard symbols and straight lines, without showing where anything physically sits. You must be able to identify the symbols for fixed and variable <a class="gl-link" href="#gl-resistor">resistors</a>, <a class="gl-link" href="#gl-capacitor">capacitors</a>, switches, <a class="gl-link" href="#gl-relay">relays</a>, <a class="gl-link" href="#gl-diode">diodes</a>, <a class="gl-link" href="#gl-transistor">transistors</a>, <a class="gl-link" href="#gl-operational-amplifier-op-amp">operational amplifiers</a> and input and output devices.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 506" role="img" aria-label="Circuit symbols for the components in this chapter: cell, battery, fixed resistor, variable resistor, potentiometer, capacitor, polarised capacitor, switch, push switch, relay, diode, LED, NPN transistor, PNP transistor and operational amplifier">
+<g transform="translate(20,4) scale(1.0)"><line x1="8" y1="40" x2="54" y2="40" class="d-line" stroke-width="2.0"/><line x1="54" y1="16" x2="54" y2="64" class="d-line" stroke-width="2.0"/><line x1="66" y1="28" x2="66" y2="52" style="stroke-width:5px" class="d-line"/><line x1="66" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><text x="44" y="28" text-anchor="middle" class="d-text">+</text></g>
+<text x="80" y="96" class="d-small" text-anchor="middle">Cell</text>
+<g transform="translate(180,4) scale(1.0)"><line x1="8" y1="40" x2="38" y2="40" class="d-line" stroke-width="2.0"/><line x1="38" y1="16" x2="38" y2="64" class="d-line" stroke-width="2.0"/><line x1="48" y1="28" x2="48" y2="52" style="stroke-width:5px" class="d-line"/><line x1="60" y1="16" x2="60" y2="64" class="d-line" stroke-width="2.0"/><line x1="70" y1="28" x2="70" y2="52" style="stroke-width:5px" class="d-line"/><line x1="70" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><text x="28" y="28" text-anchor="middle" class="d-text">+</text></g>
+<text x="240" y="96" class="d-small" text-anchor="middle">Battery</text>
+<g transform="translate(340,4) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.0"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="96" class="d-small" text-anchor="middle">Fixed resistor</text>
+<g transform="translate(20,104) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.0"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="44" y1="60" x2="76" y2="20" class="d-line" stroke-width="2.0"/><polygon points="76,20 72.8,30.3 66.6,25.3" class="d-ink"/></g>
+<text x="80" y="196" class="d-small" text-anchor="middle">Variable resistor</text>
+<g transform="translate(180,104) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.0"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="60" y1="72" x2="60" y2="58" class="d-line" stroke-width="2.0"/><polygon points="60,49 64,59 56,59" class="d-ink"/><line x1="60" y1="72" x2="112" y2="72" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="196" class="d-small" text-anchor="middle">Potentiometer</text>
+<g transform="translate(340,104) scale(1.0)"><line x1="8" y1="40" x2="52" y2="40" class="d-line" stroke-width="2.0"/><line x1="52" y1="16" x2="52" y2="64" style="stroke-width:3px" class="d-line"/><line x1="68" y1="16" x2="68" y2="64" style="stroke-width:3px" class="d-line"/><line x1="68" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="196" class="d-small" text-anchor="middle">Capacitor</text>
+<g transform="translate(20,204) scale(1.0)"><line x1="8" y1="40" x2="52" y2="40" class="d-line" stroke-width="2.0"/><line x1="52" y1="16" x2="52" y2="64" style="stroke-width:3px" class="d-line"/><line x1="68" y1="16" x2="68" y2="64" style="stroke-width:3px" class="d-line"/><line x1="68" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><text x="40" y="30" text-anchor="middle" class="d-text">+</text></g>
+<text x="80" y="296" class="d-small" text-anchor="middle">Polarised capacitor</text>
+<g transform="translate(180,204) scale(1.0)"><line x1="8" y1="40" x2="38" y2="40" class="d-line" stroke-width="2.0"/><circle cx="40" cy="40" r="3" class="d-ink"/><line x1="40" y1="40" x2="78" y2="18" class="d-line" stroke-width="2.0"/><circle cx="82" cy="40" r="3" class="d-ink"/><line x1="82" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="296" class="d-small" text-anchor="middle">Switch (toggle)</text>
+<g transform="translate(340,204) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><circle cx="38" cy="40" r="3" class="d-ink"/><circle cx="82" cy="40" r="3" class="d-ink"/><line x1="82" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="30" y1="26" x2="90" y2="26" class="d-line" stroke-width="2.0"/><line x1="60" y1="26" x2="60" y2="8" class="d-line" stroke-width="2.0"/><line x1="46" y1="8" x2="74" y2="8" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="296" class="d-small" text-anchor="middle">Push switch</text>
+<g transform="translate(20,304) scale(1.0)"><rect x="14" y="22" width="44" height="36" class="d-line" stroke-width="2.0"/><line x1="36" y1="22" x2="36" y2="6" class="d-line" stroke-width="2.0"/><line x1="36" y1="58" x2="36" y2="74" class="d-line" stroke-width="2.0"/><line x1="58" y1="40" x2="88" y2="40" stroke-dasharray="4 3" class="d-line" stroke-width="2.0"/><line x1="96" y1="6" x2="96" y2="24" class="d-line" stroke-width="2.0"/><circle cx="96" cy="26" r="3" class="d-ink"/><line x1="96" y1="74" x2="96" y2="56" class="d-line" stroke-width="2.0"/><circle cx="96" cy="54" r="3" class="d-ink"/><line x1="96" y1="54" x2="84" y2="28" class="d-line" stroke-width="2.0"/></g>
+<text x="80" y="396" class="d-small" text-anchor="middle">Relay</text>
+<g transform="translate(180,304) scale(1.0)"><line x1="8" y1="40" x2="44" y2="40" class="d-line" stroke-width="2.0"/><polygon points="44,22 44,58 76,40" class="d-line" stroke-width="2.0"/><line x1="76" y1="22" x2="76" y2="58" class="d-line" stroke-width="2.0"/><line x1="76" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="396" class="d-small" text-anchor="middle">Diode</text>
+<g transform="translate(340,304) scale(1.0)"><line x1="8" y1="40" x2="44" y2="40" class="d-line" stroke-width="2.0"/><polygon points="44,22 44,58 76,40" class="d-line" stroke-width="2.0"/><line x1="76" y1="22" x2="76" y2="58" class="d-line" stroke-width="2.0"/><line x1="76" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="60" y1="18" x2="78" y2="2" class="d-line" stroke-width="2.0"/><polygon points="78,2 74.2,9.7 69.9,5" class="d-ink"/><line x1="74" y1="26" x2="92" y2="10" class="d-line" stroke-width="2.0"/><polygon points="92,10 88.2,17.7 83.9,13" class="d-ink"/></g>
+<text x="400" y="396" class="d-small" text-anchor="middle">LED</text>
+<g transform="translate(20,404) scale(1.0)"><circle cx="64" cy="40" r="28" class="d-line" stroke-width="2.0"/><line x1="8" y1="40" x2="50" y2="40" class="d-line" stroke-width="2.0"/><line x1="50" y1="24" x2="50" y2="56" style="stroke-width:3px" class="d-line"/><line x1="50" y1="33" x2="74" y2="16" class="d-line" stroke-width="2.0"/><line x1="74" y1="16" x2="74" y2="2" class="d-line" stroke-width="2.0"/><line x1="50" y1="47" x2="74" y2="64" class="d-line" stroke-width="2.0"/><line x1="74" y1="64" x2="74" y2="78" class="d-line" stroke-width="2.0"/><polygon points="70.5,61.4 61.1,59.1 65.2,53.3" class="d-ink"/><text x="30" y="33" text-anchor="middle" class="d-small">B</text><text x="92" y="12" text-anchor="middle" class="d-small">C</text><text x="92" y="74" text-anchor="middle" class="d-small">E</text></g>
+<text x="80" y="496" class="d-small" text-anchor="middle">NPN transistor</text>
+<g transform="translate(180,404) scale(1.0)"><circle cx="64" cy="40" r="28" class="d-line" stroke-width="2.0"/><line x1="8" y1="40" x2="50" y2="40" class="d-line" stroke-width="2.0"/><line x1="50" y1="24" x2="50" y2="56" style="stroke-width:3px" class="d-line"/><line x1="50" y1="33" x2="74" y2="16" class="d-line" stroke-width="2.0"/><line x1="74" y1="16" x2="74" y2="2" class="d-line" stroke-width="2.0"/><line x1="50" y1="47" x2="74" y2="64" class="d-line" stroke-width="2.0"/><line x1="74" y1="64" x2="74" y2="78" class="d-line" stroke-width="2.0"/><polygon points="54,50 63.4,52.3 59.3,58.1" class="d-ink"/><text x="30" y="33" text-anchor="middle" class="d-small">B</text><text x="92" y="12" text-anchor="middle" class="d-small">C</text><text x="92" y="74" text-anchor="middle" class="d-small">E</text></g>
+<text x="240" y="496" class="d-small" text-anchor="middle">PNP transistor</text>
+<g transform="translate(340,404) scale(1.0)"><line x1="8" y1="22" x2="30" y2="22" class="d-line" stroke-width="2.0"/><line x1="8" y1="58" x2="30" y2="58" class="d-line" stroke-width="2.0"/><polygon points="30,6 30,74 100,40" class="d-line" stroke-width="2.0"/><line x1="100" y1="40" x2="114" y2="40" class="d-line" stroke-width="2.0"/><text x="40" y="27" text-anchor="middle" class="d-text">−</text><text x="40" y="63" text-anchor="middle" class="d-text">+</text></g>
+<text x="400" y="496" class="d-small" text-anchor="middle">Op-amp</text>
+</svg><figcaption>Circuit symbols in the IEC style used in the UK and Europe: sources, resistors, capacitors, switches, the relay, diodes, transistors and the op-amp.</figcaption></figure>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 306" role="img" aria-label="Circuit symbols for input and output devices: push switch, light-dependent resistor, thermistor, microphone, lamp, motor, buzzer, loudspeaker and LED">
+<g transform="translate(20,4) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><circle cx="38" cy="40" r="3" class="d-ink"/><circle cx="82" cy="40" r="3" class="d-ink"/><line x1="82" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="30" y1="26" x2="90" y2="26" class="d-line" stroke-width="2.0"/><line x1="60" y1="26" x2="60" y2="8" class="d-line" stroke-width="2.0"/><line x1="46" y1="8" x2="74" y2="8" class="d-line" stroke-width="2.0"/></g>
+<text x="80" y="96" class="d-small" text-anchor="middle">Push switch</text>
+<g transform="translate(180,4) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.0"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="20" y1="6" x2="38" y2="24" class="d-line" stroke-width="2.0"/><polygon points="40,26 32.1,22.6 36.6,18.1" class="d-ink"/><line x1="36" y1="2" x2="54" y2="20" class="d-line" stroke-width="2.0"/><polygon points="56,22 48.1,18.6 52.6,14.1" class="d-ink"/></g>
+<text x="240" y="96" class="d-small" text-anchor="middle">LDR</text>
+<g transform="translate(340,4) scale(1.0)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.0"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.0"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="46" y1="58" x2="74" y2="20" class="d-line" stroke-width="2.0"/><line x1="46" y1="58" x2="34" y2="58" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="96" class="d-small" text-anchor="middle">Thermistor</text>
+<g transform="translate(20,104) scale(1.0)"><line x1="8" y1="40" x2="38" y2="40" class="d-line" stroke-width="2.0"/><circle cx="60" cy="40" r="22" class="d-line" stroke-width="2.0"/><line x1="48" y1="28" x2="48" y2="52" style="stroke-width:4px" class="d-line"/><line x1="82" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="80" y="196" class="d-small" text-anchor="middle">Microphone</text>
+<g transform="translate(180,104) scale(1.0)"><line x1="8" y1="40" x2="38" y2="40" class="d-line" stroke-width="2.0"/><circle cx="60" cy="40" r="22" class="d-line" stroke-width="2.0"/><line x1="44.4" y1="24.4" x2="75.6" y2="55.6" class="d-line" stroke-width="2.0"/><line x1="44.4" y1="55.6" x2="75.6" y2="24.4" class="d-line" stroke-width="2.0"/><line x1="82" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="196" class="d-small" text-anchor="middle">Lamp</text>
+<g transform="translate(340,104) scale(1.0)"><line x1="8" y1="40" x2="38" y2="40" class="d-line" stroke-width="2.0"/><circle cx="60" cy="40" r="22" class="d-line" stroke-width="2.0"/><text x="60" y="47" text-anchor="middle" class="d-text">M</text><line x1="82" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/></g>
+<text x="400" y="196" class="d-small" text-anchor="middle">Motor</text>
+<g transform="translate(20,204) scale(1.0)"><path d="M38,22 H82 A22,22 0 0 1 38,22 Z" class="d-line" stroke-width="2.0" fill="none"/><path d="M8,56 H48 V40.4 M72,40.4 V56 H112" class="d-line" stroke-width="2.0" fill="none"/></g>
+<text x="80" y="296" class="d-small" text-anchor="middle">Buzzer</text>
+<g transform="translate(180,204) scale(1.0)"><line x1="20" y1="34" x2="58" y2="34" class="d-line" stroke-width="2.0"/><line x1="20" y1="46" x2="58" y2="46" class="d-line" stroke-width="2.0"/><rect x="58" y="28" width="14" height="24" class="d-line" stroke-width="2.0"/><polygon points="72,28 94,14 94,66 72,52" class="d-line" stroke-width="2.0"/></g>
+<text x="240" y="296" class="d-small" text-anchor="middle">Loudspeaker</text>
+<g transform="translate(340,204) scale(1.0)"><line x1="8" y1="40" x2="44" y2="40" class="d-line" stroke-width="2.0"/><polygon points="44,22 44,58 76,40" class="d-line" stroke-width="2.0"/><line x1="76" y1="22" x2="76" y2="58" class="d-line" stroke-width="2.0"/><line x1="76" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.0"/><line x1="60" y1="18" x2="78" y2="2" class="d-line" stroke-width="2.0"/><polygon points="78,2 74.2,9.7 69.9,5" class="d-ink"/><line x1="74" y1="26" x2="92" y2="10" class="d-line" stroke-width="2.0"/><polygon points="92,10 88.2,17.7 83.9,13" class="d-ink"/></g>
+<text x="400" y="296" class="d-small" text-anchor="middle">LED</text>
+</svg><figcaption>Symbols for input devices (push switch, LDR, thermistor, microphone) and output devices (lamp, motor, buzzer, loudspeaker, LED).</figcaption></figure>
+<p>The conventions are few. Symbols follow IEC 60617 in the UK and Europe, but books vary: some circle the <a class="gl-link" href="#gl-light-dependent-resistor-ldr">LDR</a>, draw a relay&rsquo;s coil as a winding, a resistor as a zigzag or a microphone as a half-disc. Components are labelled by type and number (R1, C2, Q1 for a transistor) with values beside them, often written 4k7 for 4.7 kΩ or 100n for 100 nF. Conductors are straight lines meeting at right angles; a dot marks a junction, and lines that cross without a dot are not connected. The positive supply runs along the top and 0 V along the bottom, and <em>conventional <a class="gl-link" href="#gl-current">current</a></em> flows from positive to negative, the direction a diode&rsquo;s arrow points. Signals flow from left to right, inputs on the left, processing in the middle and outputs on the right.</p>
+<p>Polarised components (diodes, LEDs, electrolytic capacitors and cells, whose longer thin line is positive) must be drawn the right way round.</p>
+<div class="widget" data-widget="symbol-drill" data-tier="core" role="group" aria-labelledby="tool-10"><p class="widget-kicker" id="tool-10" role="heading" aria-level="4"><span class="tool-no">Tool 10</span> <span class="tool-name">Circuit symbol drill</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<div class="widget" data-widget="io-symbol-drill" data-tier="core" role="group" aria-labelledby="tool-11"><p class="widget-kicker" id="tool-11" role="heading" aria-level="4"><span class="tool-no">Tool 11</span> <span class="tool-name">Input and output symbols</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div>
+<p>Notice that several symbols share a body and differ only in a mark: the LDR and the resistor, the diode and the <a class="gl-link" href="#gl-light-emitting-diode-led">LED</a>, the NPN and PNP transistor. The mark is what identifies the symbol.</p>
+<aside class="callout callout-tip"><p class="callout-title"><span class="callout-kind">Exam tip</span> Arrows in, arrows out</p><p>Two arrows pointing towards a component mean it detects light, so an LDR. Two arrows pointing away mean it gives out light, so an LED. A symbol with arrows that point the wrong way is a different component, so check the direction before you name it.</p></aside>
+<p>In a dark-activated night light, a fixed resistor runs from the positive supply to a junction and an LDR from the junction to 0 V, a <a class="gl-link" href="#gl-potential-divider">potential divider</a> (input); the junction feeds, through a resistor, the base of an NPN transistor (process); the collector carries an LED and its series resistor (output). In daylight the LDR&rsquo;s <a class="gl-link" href="#gl-resistance">resistance</a> is low, the junction <a class="gl-link" href="#gl-voltage">voltage</a> stays below about 0.7 V and the transistor is off. As night falls the LDR&rsquo;s resistance climbs, the junction voltage passes 0.7 V, the transistor conducts and the LED lights. B3.4 builds on this to select components for your own designs.</p>
+<figure class="diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 400" role="img" aria-label="Circuit diagram of a dark-activated night light: a fixed resistor R1 and a light-dependent resistor in series between the 5 volt rail and 0 volts form a potential divider; its junction feeds the base of an NPN transistor through resistor R2; the collector carries resistor R3 and an LED to the positive rail">
+<line x1="70" y1="24" x2="256" y2="24" class="d-line" stroke-width="2"/>
+<line x1="70" y1="364" x2="256" y2="364" class="d-line" stroke-width="2"/>
+<text x="270" y="28" class="d-small" text-anchor="start">+5 V</text>
+<text x="270" y="368" class="d-small" text-anchor="start">0 V</text>
+<g transform="translate(70,80) rotate(90) scale(0.7) translate(-60,-40)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.9"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.9"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.9"/></g>
+<line x1="70" y1="24" x2="70" y2="43.6" class="d-line" stroke-width="2"/>
+<line x1="70" y1="116.4" x2="70" y2="222" class="d-line" stroke-width="2"/>
+<g transform="translate(70,300) rotate(90) scale(0.7) translate(-60,-40)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.9"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.9"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.9"/><line x1="20" y1="6" x2="38" y2="24" class="d-line" stroke-width="2.9"/><polygon points="40,26 32.1,22.6 36.6,18.1" class="d-ink"/><line x1="36" y1="2" x2="54" y2="20" class="d-line" stroke-width="2.9"/><polygon points="56,22 48.1,18.6 52.6,14.1" class="d-ink"/></g>
+<line x1="70" y1="222" x2="70" y2="263.6" class="d-line" stroke-width="2"/>
+<line x1="70" y1="336.4" x2="70" y2="364" class="d-line" stroke-width="2"/>
+<circle cx="70" cy="222" r="4" class="d-ink"/>
+<text x="104" y="84" class="d-small" text-anchor="start">R1</text>
+<text x="104" y="304" class="d-small" text-anchor="start">LDR</text>
+<text x="58" y="214" class="d-small" text-anchor="end">junction</text>
+<line x1="70" y1="222" x2="114" y2="222" class="d-line" stroke-width="2"/>
+<g transform="translate(150,222) rotate(0) scale(0.7) translate(-60,-40)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.9"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.9"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.9"/></g>
+<line x1="186.4" y1="222" x2="190" y2="222" class="d-line" stroke-width="2"/>
+<text x="150" y="204" class="d-small" text-anchor="middle">R2</text>
+<g transform="translate(182,182)"><circle cx="64" cy="40" r="28" class="d-line" stroke-width="2.0"/><line x1="8" y1="40" x2="50" y2="40" class="d-line" stroke-width="2.0"/><line x1="50" y1="24" x2="50" y2="56" style="stroke-width:3px" class="d-line"/><line x1="50" y1="33" x2="74" y2="16" class="d-line" stroke-width="2.0"/><line x1="74" y1="16" x2="74" y2="2" class="d-line" stroke-width="2.0"/><line x1="50" y1="47" x2="74" y2="64" class="d-line" stroke-width="2.0"/><line x1="74" y1="64" x2="74" y2="78" class="d-line" stroke-width="2.0"/><polygon points="70.5,61.4 61.1,59.1 65.2,53.3" class="d-ink"/><text x="30" y="33" text-anchor="middle" class="d-small">B</text><text x="92" y="12" text-anchor="middle" class="d-small">C</text><text x="92" y="74" text-anchor="middle" class="d-small">E</text></g>
+<text x="280" y="212" class="d-small" text-anchor="start">Q1</text>
+<g transform="translate(256,70) rotate(90) scale(0.7) translate(-60,-40)"><line x1="8" y1="40" x2="36" y2="40" class="d-line" stroke-width="2.9"/><rect x="36" y="31" width="48" height="18" class="d-line" stroke-width="2.9"/><line x1="84" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.9"/></g>
+<line x1="256" y1="24" x2="256" y2="33.6" class="d-line" stroke-width="2"/>
+<line x1="256" y1="106.4" x2="256" y2="111" class="d-line" stroke-width="2"/>
+<g transform="translate(256,147) rotate(90) scale(0.7) translate(-60,-40)"><line x1="8" y1="40" x2="44" y2="40" class="d-line" stroke-width="2.9"/><polygon points="44,22 44,58 76,40" class="d-line" stroke-width="2.9"/><line x1="76" y1="22" x2="76" y2="58" class="d-line" stroke-width="2.9"/><line x1="76" y1="40" x2="112" y2="40" class="d-line" stroke-width="2.9"/><line x1="60" y1="18" x2="78" y2="2" class="d-line" stroke-width="2.9"/><polygon points="78,2 74.2,9.7 69.9,5" class="d-ink"/><line x1="74" y1="26" x2="92" y2="10" class="d-line" stroke-width="2.9"/><polygon points="92,10 88.2,17.7 83.9,13" class="d-ink"/></g>
+<line x1="256" y1="184" x2="256" y2="184" class="d-line" stroke-width="2"/>
+<line x1="256" y1="260" x2="256" y2="364" class="d-line" stroke-width="2"/>
+<text x="290" y="74" class="d-small" text-anchor="start">R3</text>
+<text x="290" y="152" class="d-small" text-anchor="start">LED</text>
+<text x="70" y="392" class="d-small" text-anchor="middle">Input: divider</text>
+<text x="165" y="392" class="d-small" text-anchor="middle">Process</text>
+<text x="266" y="392" class="d-small" text-anchor="middle">Output</text>
+<text x="340" y="150" class="d-small" text-anchor="start">Daylight: LDR low,</text>
+<text x="340" y="168" class="d-small" text-anchor="start">junction under 0.7 V,</text>
+<text x="340" y="186" class="d-small" text-anchor="start">LED off</text>
+<text x="340" y="230" class="d-small" text-anchor="start">Dark: LDR high,</text>
+<text x="340" y="248" class="d-small" text-anchor="start">junction over 0.7 V,</text>
+<text x="340" y="266" class="d-small" text-anchor="start">LED on</text>
+</svg><figcaption>The dark-activated night light: the LDR and R1 form the divider (input), Q1 switches (process) and the LED lights (output).</figcaption></figure>
+<details class="widget-extra" data-widget-extra="night-light"><summary><span class="tool-no">Tool 12</span> <span class="we-kind">Extra practice</span> <span class="we-name">Night-light divider</span><span class="we-purpose">Move the fixed resistor and see when the divider switches the LED on</span></summary><div class="widget" data-widget="night-light" data-tier="extra" role="group" aria-labelledby="tool-12"><p class="widget-kicker" id="tool-12" role="heading" aria-level="4"><span class="tool-no">Tool 12</span> <span class="tool-name">Night-light divider</span></p><div class="widget-body"><p class="widget-fallback">This interactive needs JavaScript. The text around it explains the same idea.</p></div></div></details>
+<p>The LED switches on when the junction voltage passes about 0.7 V, and changing the fixed resistor changes the light level at which that happens.</p>
+<div class="quick-check" id="qc-27" data-check="qc-27" data-stmt="A3.4.14" role="group" aria-labelledby="qc-27-k"><p class="qc-kicker" id="qc-27-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.14</span></p><p class="qc-question">On a circuit diagram two wires cross, and there is no dot where they cross. What does this mean?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">They are joined at that point</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">The wires carry the same current</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">C</span><span class="qc-text">They are not connected to each other</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">D</span><span class="qc-text">One wire is the positive supply and the other is 0 V</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A dot marks a junction. Lines that cross without a dot pass over each other with no connection. Joined wires would be shown with a dot, and the polarity of the wires is not shown by a crossing.</div></div>
+<div class="quick-check" id="qc-28" data-check="qc-28" data-stmt="A3.4.14" data-alt="1" hidden role="group" aria-labelledby="qc-28-k"><p class="qc-kicker" id="qc-28-k" role="heading" aria-level="4">Quick check<span class="w-sr"> A3.4.14</span></p><p class="qc-question">On a circuit diagram a symbol shows a rectangle beside a hinged switch contact, joined by a dashed line. Which component is it?</p><ol class="qc-options"><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">A</span><span class="qc-text">Variable resistor</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">B</span><span class="qc-text">Transistor</span></button></li><li><button type="button" class="qc-option" data-correct="0"><span class="qc-letter">C</span><span class="qc-text">Capacitor</span></button></li><li><button type="button" class="qc-option" data-correct="1"><span class="qc-letter">D</span><span class="qc-text">Relay</span></button></li></ol><p class="qc-feedback" role="status" aria-live="polite"></p><div class="qc-why" hidden>A rectangle for the coil beside a switch, joined by a dashed line, is the symbol of a relay, in which the coil closes the contacts. A variable resistor is a rectangle with an arrow, a transistor is a circle with a base bar and two angled leads, and a capacitor is two parallel plates.</div></div>
+<aside class="callout callout-key"><p class="callout-title"><span class="callout-kind">Key idea</span></p><p>An <a class="gl-link" href="#gl-electronic-system">electronic system</a> senses (input), decides (process) and acts (output); feedback returns a measurement of the result to the process stage, and that is what makes a system closed loop. Every component and symbol on the guide&rsquo;s list does one of these jobs, and its symbol shape tells you which.</p></aside>
+<p><strong>Links to other topics.</strong> The materials in an electronic product are chosen on the electrical resistivity and conductivity, thermal conductivity and flammability of A3.1.</p>
+<p>Whether a product uses an analogue circuit, a digital controller or a mechanism to do a job is the choice B3.3 examines against the mechanical alternatives. Electronics change how a product is made, from automated assembly to testing, which affects the production systems of B4.1. A designer of an IoT product carries the responsibilities for safety, security and data set out in C1.1, and electronic systems are among the strongest tools for the inclusive design of C1.2, as the <a class="gl-link" href="#gl-braille-display">braille display</a> shows. Product analysis in C3.1 asks whether the electronics actually make a product more effective. E-waste and the difficulty of separating components make electronics a hard case for the circular economy of C2.2, and every added circuit changes the life-cycle analysis of C3.2.</p>
+<div class="my-notes" data-stmt="A3.4.14" data-title="Circuit diagrams"></div>
+</section><section class="chapter-section" id="case-studies" data-section="case-studies" data-tick="1"><div class="section-head"><h2>Case studies</h2></div><p><strong>Nest Learning Thermostat (2011).</strong> Nest Labs, founded by Tony Fadell, formerly head of Apple&rsquo;s iPod division, and Matt Rogers, launched its first product on 25 October 2011 at $249. It is a closed-loop control system in a dial. Inputs are the rotating ring, six sensors tracking temperature, humidity, ambient light and motion near and far, and commands from a phone over Wi-Fi; the processor runs software that learns the household&rsquo;s routine in about a week and drops to an energy-saving setting when no movement is detected; the output switches the heating or cooling system, and the temperature sensor closes the loop. Google bought Nest for $3.2 billion in January 2014. The trade-off emerged later: on 25 October 2025 Google ended support for the first- and second-generation units, which keep running their schedules and can still be adjusted on the wall but lose app control, remote access and software updates. An embedded, connected product lives as long as its services do, which is a point for A3.4.2 and A3.4.13 as much as for A3.4.11.</p>
+<p><strong>BBC micro:bit (2016).</strong> Announced by the BBC in March 2015 and delivered to Year 7 pupils across the UK in 2016, with the aim of giving one to every pupil in the year, around a million devices, the micro:bit was designed with partners including Arm, Microsoft, Samsung, Nordic Semiconductor, Lancaster University and element14 to put a complete electronic system in a child&rsquo;s hand. The original board carries a Nordic nRF51822 microcontroller (an Arm Cortex-M0 at 16 MHz with 16 KB of RAM and 256 KB of flash memory), two buttons, an accelerometer and a magnetometer as inputs, a 5 × 5 matrix of 25 LEDs that doubles as a light sensor, Bluetooth and radio, and a 25-pin edge connector for external sensors and actuators. The V2 of October 2020 moved to an nRF52833 (Cortex-M4 at 64 MHz, 128 KB of RAM, 512 KB of flash) and added a microphone, a speaker and a touch-sensitive logo, so that analogue input, digital processing and analogue output now sit on one board. Its design trade-off is deliberate: the pins supply only small currents, so a motor needs a driver circuit, in exchange for a board cheap and safe enough to give away. The Micro:bit Educational Foundation, set up in October 2016, carries the project on.</p>
+<p><strong class="b-long">Fairphone 2 to Fairphone 5 (2015–2023).</strong> Fairphone, a social enterprise founded in Amsterdam in January 2013 by Bas van Abel and others, set out to show that a smartphone could be designed for responsibility as well as performance. The Fairphone 2 of December 2015 was modular: its display and battery could be replaced without tools, and its internal modules were held by ordinary Phillips screws and spring connectors, which earned it iFixit&rsquo;s repairability score of 10 out of 10. The Fairphone 5 of August 2023 kept the approach, with ten replaceable spare parts, a five-year warranty, security updates promised until at least 2031 and the same perfect iFixit score, which the Fairphone 2, 3, 4 and 5 all share. The trade-offs are plain: connectors and removable parts make the phone thicker and dearer than a sealed rival, and its performance is modest. Against that it answers A3.4.2 directly, by designing the electronics for disassembly, repair and a long life rather than for replacement.</p>
+</section><section class="chapter-section" id="glossary" data-section="glossary" data-tick="1"><div class="section-head"><h2>Glossary</h2></div><ul>
+<li id="gl-electronic-system" class="gl-entry"><strong>Electronic system</strong> — a group of electronic components connected to sense a condition, process it and produce a response.</li>
+<li id="gl-feedback" class="gl-entry"><strong>Feedback</strong> — returning a measurement of a system&rsquo;s output to its process stage so that the system can correct itself.</li>
+<li id="gl-analogue-signal" class="gl-entry"><strong>Analogue signal</strong> — a signal that varies continuously and can take any value within its range.</li>
+<li id="gl-digital-signal" class="gl-entry"><strong>Digital signal</strong> — a signal that takes only discrete values, usually two levels representing 0 and 1.</li>
+<li id="gl-analogue-to-digital-converter-adc" class="gl-entry"><strong>Analogue-to-digital converter (ADC)</strong> — a circuit that samples an analogue voltage and converts it into a binary number.</li>
+<li id="gl-frequency" class="gl-entry"><strong>Frequency</strong> — the number of cycles of a repeating signal per second, measured in hertz (Hz).</li>
+<li id="gl-voltage" class="gl-entry"><strong>Voltage</strong> — the potential difference between two points, measured in volts (V).</li>
+<li id="gl-current" class="gl-entry"><strong>Current</strong> — how quickly electric charge flows past a point, measured in amperes (A).</li>
+<li id="gl-resistance" class="gl-entry"><strong>Resistance</strong> — a component&rsquo;s opposition to current, measured in ohms (Ω).</li>
+<li id="gl-power" class="gl-entry"><strong>Power</strong> — how fast energy is transferred, measured in watts (W); P = VI.</li>
+<li id="gl-si-multiplier-prefix" class="gl-entry"><strong>SI multiplier (prefix)</strong> — a standard multiplier written before a unit; the guide&rsquo;s eight are pico (p), nano (n), micro (µ), milli (m), kilo (k), mega (M), giga (G) and tera (T).</li>
+<li id="gl-ohm-s-law" class="gl-entry"><strong>Ohm&rsquo;s law</strong> — the current through a conductor is proportional to the voltage across it: V = IR.</li>
+<li id="gl-truth-table" class="gl-entry"><strong>Truth table</strong> — a table that lists the output of a logic gate or circuit for every combination of its inputs.</li>
+<li id="gl-set-point" class="gl-entry"><strong>Set point</strong> — the value of a quantity that a control circuit is meant to hold.</li>
+<li id="gl-binary" class="gl-entry"><strong>Binary</strong> — a number system using only the digits 0 and 1, the form in which digital systems store and process information.</li>
+<li id="gl-logic-gate" class="gl-entry"><strong>Logic gate</strong> — a digital circuit whose output is 1 or 0 according to a fixed rule applied to its inputs.</li>
+<li id="gl-passive-component" class="gl-entry"><strong>Passive component</strong> — a component, such as a resistor or capacitor, that cannot amplify a signal or add energy to it.</li>
+<li id="gl-active-component" class="gl-entry"><strong>Active component</strong> — a semiconductor component, such as a transistor, that can control one current with another and so switch or amplify.</li>
+<li id="gl-resistor" class="gl-entry"><strong>Resistor</strong> — a component that limits current or sets a voltage, with a fixed value in ohms.</li>
+<li id="gl-capacitor" class="gl-entry"><strong>Capacitor</strong> — a component that stores electric charge and releases it, used for smoothing, timing and filtering.</li>
+<li id="gl-relay" class="gl-entry"><strong>Relay</strong> — an electrically operated switch in which a coil closes contacts, allowing a small current to control a large or isolated circuit.</li>
+<li id="gl-diode" class="gl-entry"><strong>Diode</strong> — a semiconductor component that conducts in one direction only.</li>
+<li id="gl-light-emitting-diode-led" class="gl-entry"><strong>Light-emitting diode (LED)</strong> — a diode that emits light when current flows through it in the forward direction.</li>
+<li id="gl-transistor" class="gl-entry"><strong>Transistor</strong> — a semiconductor component in which a small base current controls a larger collector–emitter current, acting as a switch or amplifier.</li>
+<li id="gl-integrated-circuit-ic" class="gl-entry"><strong>Integrated circuit (IC)</strong> — many components manufactured together on a single silicon chip.</li>
+<li id="gl-sensor" class="gl-entry"><strong>Sensor</strong> — an input device that automatically detects a physical quantity and converts it into an electrical signal.</li>
+<li id="gl-transducer" class="gl-entry"><strong>Transducer</strong> — a device that converts one form of energy into another, such as a microphone or a loudspeaker.</li>
+<li id="gl-light-dependent-resistor-ldr" class="gl-entry"><strong>Light-dependent resistor (LDR)</strong> — a sensor whose resistance falls as the light falling on it increases.</li>
+<li id="gl-thermistor" class="gl-entry"><strong>Thermistor</strong> — a sensor whose resistance changes with temperature; the common NTC type falls in resistance as it warms.</li>
+<li id="gl-potential-divider" class="gl-entry"><strong>Potential divider</strong> — two resistors in series across a supply, producing at their junction a voltage that depends on the ratio of their resistances.</li>
+<li id="gl-signal-conditioning" class="gl-entry"><strong>Signal conditioning</strong> — analogue processing that amplifies, filters, compares or times a varying signal so that it is fit for the next stage.</li>
+<li id="gl-program-control" class="gl-entry"><strong>Program control</strong> — digital processing in which a stored program, run by a processor, decides the outputs from the inputs.</li>
+<li id="gl-microcontroller" class="gl-entry"><strong>Microcontroller</strong> — a programmable integrated circuit combining a processor, memory and input/output pins on one chip.</li>
+<li id="gl-programmable-integrated-circuit-pic" class="gl-entry"><strong>Programmable integrated circuit (PIC)</strong> — the guide&rsquo;s description of a microcontroller: a single chip that can be loaded with software to do many different processing jobs.</li>
+<li id="gl-control-circuit" class="gl-entry"><strong>Control circuit</strong> — a processing stage that monitors a quantity and switches or adjusts an output to keep it at a set point.</li>
+<li id="gl-actuator" class="gl-entry"><strong>Actuator</strong> — an output device that produces physical movement, such as a motor or solenoid.</li>
+<li id="gl-haptic-device" class="gl-entry"><strong>Haptic device</strong> — an output component that produces touch feedback, such as a vibration motor in a phone or a force in a game controller.</li>
+<li id="gl-braille-display" class="gl-entry"><strong>Braille display</strong> — an output component in which a row of pins rises and falls to form braille characters that a user reads by touch.</li>
+<li id="gl-pulse-width-modulation-pwm" class="gl-entry"><strong>Pulse-width modulation (PWM)</strong> — rapidly switching a digital output on and off and varying the on-time fraction to control the average power delivered.</li>
+<li id="gl-open-loop-system" class="gl-entry"><strong>Open-loop system</strong> — a system that acts on its input without measuring the result.</li>
+<li id="gl-closed-loop-system" class="gl-entry"><strong>Closed-loop system</strong> — a system that measures its output and feeds the measurement back to correct its operation.</li>
+<li id="gl-operational-amplifier-op-amp" class="gl-entry"><strong>Operational amplifier (op-amp)</strong> — a voltage amplifier of very high gain with inverting and non-inverting inputs and one output, used as a building block of analogue circuits.</li>
+<li id="gl-comparator" class="gl-entry"><strong>Comparator</strong> — a circuit, often an op-amp without feedback, whose output switches between two levels according to which of its inputs is higher.</li>
+<li id="gl-embedded-system" class="gl-entry"><strong>Embedded system</strong> — a computer built into a product to perform one dedicated function.</li>
+<li id="gl-circuit-diagram" class="gl-entry"><strong>Circuit diagram</strong> — a drawing that uses standard symbols to show the components of a circuit and how they are connected.</li>
+</ul>
+</section><section class="chapter-section" id="check-your-understanding" data-section="check-your-understanding" data-tick="1"><div class="section-head"><h2>Check your understanding</h2></div><p class="cmd-terms-link">Each question opens with a command term that sets how much to write: <a href="exam-technique.html#command-terms">what each command term asks for</a>.</p><p>The first questions are multiple choice, the form Paper 1 uses; the rest are short-answer and extended-response questions, the kinds Paper 2 uses.</p>
+<p><strong>1. Which of the following input devices produces a digital signal?</strong> [1] <a class="q-tag" href="#A3.4.7" title="The statement this question tests">A3.4.7</a></p>
+<ul>
+<li>A. A reed switch on a window frame</li>
+<li>B. A thermistor in a potential divider</li>
+<li>C. A microphone</li>
+<li>D. A light-dependent resistor</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>A.</strong> A switch is either open or closed, two states, so its signal is digital. The thermistor, microphone and LDR produce continuously varying signals, which are analogue until an ADC or comparator converts them.</p>
+</div></details>
+<p><strong>2. Which of the following output components produces an analogue output, whose response varies continuously with the signal driving it?</strong> [1] <a class="q-tag" href="#A3.4.10" title="The statement this question tests">A3.4.10</a></p>
+<ul>
+<li>A. A buzzer</li>
+<li>B. A relay</li>
+<li>C. A speaker</li>
+<li>D. A braille display</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>C.</strong> A speaker&rsquo;s cone follows the signal voltage, so it can reproduce any sound. A buzzer sounds one fixed tone when switched on, a relay&rsquo;s contacts are open or closed, and each pin of a braille display is up or down: all three are digital, two-state outputs.</p>
+</div></details>
+<p><strong>3. In a baby monitor, the microphone&rsquo;s tiny signal is amplified and filtered by an op-amp circuit before a microcontroller decides whether the sound is loud enough to alert the parents. Which statement correctly names the two processing stages?</strong> [1] <a class="q-tag" href="#A3.4.8" title="The statement this question tests">A3.4.8</a></p>
+<ul>
+<li>A. Both stages are signal conditioning</li>
+<li>B. The op-amp stage is signal conditioning and the microcontroller stage is program control</li>
+<li>C. The op-amp stage is program control and the microcontroller stage is signal conditioning</li>
+<li>D. Both stages are program control</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>B.</strong> Amplifying and filtering a varying analogue signal is signal conditioning, set by component values; deciding by a stored rule in a microcontroller is program control, set by software. Most products use the two in that order.</p>
+</div></details>
+<p><strong>4. Which of the following is an active component?</strong> [1] <a class="q-tag" href="#A3.4.6" title="The statement this question tests">A3.4.6</a></p>
+<ul>
+<li>A. Transistor</li>
+<li>B. Capacitor</li>
+<li>C. Potentiometer</li>
+<li>D. Relay</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>A.</strong> A transistor controls a large current with a small one and can amplify. The capacitor and potentiometer store or resist, and a relay switches mechanically without amplifying a signal, so all three are passive.</p>
+</div></details>
+<p><strong>5. A toaster browns bread for the time set on its dial, whatever the bread. Which statement describes the system?</strong> [1] <a class="q-tag" href="#A3.4.11" title="The statement this question tests">A3.4.11</a></p>
+<ul>
+<li>A. Closed loop, because the user sets a target</li>
+<li>B. Closed loop, because it switches itself off</li>
+<li>C. Open loop, because the output is not measured</li>
+<li>D. Open loop, because it has no input for the user to set</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>C.</strong> Nothing measures how brown the bread is; the system runs its action and stops. Setting the dial is an input, not feedback, and switching off on a timer is not a response to the output.</p>
+</div></details>
+<p><strong>6. A car&rsquo;s interior light must come on when the driver&rsquo;s door or the passenger&rsquo;s door, or both, is open. Which logic gate gives this behaviour from the two door switches?</strong> [1] <a class="q-tag" href="#A3.4.5" title="The statement this question tests">A3.4.5</a></p>
+<ul>
+<li>A. AND</li>
+<li>B. OR</li>
+<li>C. XOR</li>
+<li>D. NOR</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>B.</strong> OR outputs 1 when at least one input is 1, including when both are. XOR would switch the light off when both doors are open, AND would need both open, and NOR gives the opposite behaviour.</p>
+</div></details>
+<p><strong>7. An op-amp with no feedback components has a thermistor&rsquo;s potential-divider voltage on one input and a fixed reference voltage on the other. Its output will</strong> [1] <a class="q-tag" href="#A3.4.12" title="The statement this question tests">A3.4.12</a></p>
+<ul>
+<li>A. be an amplified copy of the voltage difference between the inputs</li>
+<li>B. equal the average of the two input voltages, as a potential divider would give</li>
+<li>C. stay at 0 V until the two inputs are equal, then rise smoothly with the difference</li>
+<li>D. swing to a supply rail, depending on which input is higher</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>D.</strong> Without feedback the gain is so high that any difference between the inputs drives the output to its limit, so the op-amp acts as a comparator and produces a digital decision from analogue inputs. The gain is far too high for a faithful copy, so the output saturates; it is neither an average nor a smooth rise.</p>
+</div></details>
+<p><strong>8. A capacitor is labelled 100n. Its capacitance is</strong> [1] <a class="q-tag" href="#A3.4.4" title="The statement this question tests">A3.4.4</a></p>
+<ul>
+<li>A. 100 µF</li>
+<li>B. 100 pF</li>
+<li>C. 100 mF</li>
+<li>D. 100 nF</li>
+</ul>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p><strong>D.</strong> The prefix n is nano, 10⁻⁹, so 100 nF is 1 × 10⁻⁷ F, or 0.1 µF. The other options confuse the prefixes micro, pico and milli.</p>
+</div></details>
+<p><strong>9. Outline what is meant by a <em>closed-loop system</em> and explain, with an example, the purpose of feedback in such a system.</strong> [4]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>A closed-loop system is one in which a sensor measures the system&rsquo;s output and feeds the measurement back to the process stage, which compares it with the set point and adjusts the output to reduce the difference. In a central-heating thermostat the temperature sensor measures the result of the boiler running: when the room reaches the set temperature the controller switches the boiler off, and when the room cools below it the boiler is switched on again. Feedback therefore holds the output at the target despite disturbances such as an opened window, saving energy and preventing overheating, which an open-loop timer could not do.</p>
+</div></details>
+<p><strong>10. A circuit diagram contains the following symbols: (a) a rectangle with an arrow pointing diagonally through it; (b) two parallel lines of equal length at right angles to the conductor; (c) a triangle pointing along the conductor with a bar across its tip and two small arrows leaving it; (d) a triangle with two inputs on its flat side marked + and −, and one output at its point; (e) a rectangle with two arrows pointing in towards it; (f) a circle containing the letter M. Identify each component.</strong> [6]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>(a) A variable resistor (potentiometer). (b) A capacitor, non-polarised; a + beside one plate would show a polarised one. (c) A light-emitting diode, since the arrows show light leaving; without the arrows it would be a plain diode. (d) An operational amplifier. (e) A light-dependent resistor, the arrows showing light arriving at a resistor. (f) A motor.</p>
+</div></details>
+<p><strong>11. Distinguish between an analogue and a digital signal, and explain why a smartphone needs both an ADC and a DAC to make a voice call.</strong> [5]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>An analogue signal varies continuously and may take any value within its range; a digital signal takes only discrete values, normally two levels representing 0 and 1. A voice is a continuous variation in air pressure, so the microphone produces an analogue voltage, but the phone&rsquo;s processor and radio handle only binary numbers, so an ADC must sample the microphone voltage and convert each sample to a number before it can be compressed, encrypted and transmitted. The numbers arriving by radio from the other caller must be converted back by a DAC into a continuously varying voltage, because the earpiece loudspeaker is an analogue device whose cone moves in proportion to the voltage applied to it.</p>
+</div></details>
+<p><strong>12. A microcontroller output pin can supply at most 20 mA at 5 V, but a designer wants it to switch a 12 V motor that draws 400 mA. Explain how a transistor allows the pin to control the motor, and state one reason the designer might use a relay instead.</strong> [5]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>The pin cannot supply the motor&rsquo;s current or voltage, so it is connected through a resistor to the base of an NPN transistor whose collector–emitter path is in series with the motor and the 12 V supply. A base current of a few milliamps from the pin switches the transistor on (4 mA is enough for a transistor with a gain of 100), allowing the much larger 400 mA to flow from the 12 V supply through the motor; when the pin goes LOW the transistor turns off and the motor stops. A diode across the motor protects the transistor from the voltage spike produced when the motor is switched off. A relay might be used instead because its contacts are electrically isolated from the control circuit, which is essential for a mains-voltage load, or because mechanical contacts can carry very large currents without the heating of a semiconductor.</p>
+</div></details>
+<p><strong>13. A circuit diagram shows a fixed resistor from the positive supply to a junction, a light-dependent resistor from the junction to 0 V, a resistor from the junction to the base of an NPN transistor, and an LED with a series resistor between the positive supply and the transistor&rsquo;s collector. Describe the function of each part and explain how the circuit behaves as darkness falls.</strong> [5]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>The fixed resistor and the LDR form a potential divider, the input stage: the junction voltage is the share of the supply set by the LDR&rsquo;s resistance relative to the fixed resistor&rsquo;s. The base resistor limits the current flowing into the transistor&rsquo;s base. The transistor is the process stage, switching on when its base voltage exceeds about 0.7 V. The LED is the output and its series resistor limits the LED current to a safe value. In daylight the LDR&rsquo;s resistance is low, so the junction voltage is low, the transistor is off and the LED is dark. As the light fades the LDR&rsquo;s resistance rises, the junction voltage rises past about 0.7 V, base current flows, the transistor conducts and the LED lights. The circuit is open loop, because nothing measures the LED&rsquo;s own output.</p>
+</div></details>
+<p><strong>14. Explain the responsibilities of the designer of an internet-connected kettle that can be switched on from a phone, identifying the features that would make it safe and energy-efficient.</strong> [6]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>Safety is the first responsibility, because the product combines mains electricity, water and a heating element with remote operation: it must be impossible to switch the kettle on when it is empty, so a water-level or temperature sensor and a thermal cut-out must override any command from the phone, and the mains side must be isolated from the low-voltage electronics by a relay and tested to the relevant standards. Energy matters because a connected kettle keeps a Wi-Fi module permanently awake, so standby consumption should be minimised and the kettle should not keep water hot indefinitely. Security and privacy matter because the connection must be encrypted and updated so that the kettle cannot be hijacked, and data about when a household boils water should be kept to a minimum. Longevity matters because the designer should plan how long the servers and updates will be provided and ensure the kettle still works as a kettle when they end, otherwise connectivity shortens its life and adds to e-waste, which the Global E-waste Monitor 2024 put at 62 million tonnes in 2022. Finally the designer should ask whether the feature improves life enough to justify the extra components, cost and waste; for many users a few seconds saved will not, and a well-judged design would make the connected features optional rather than essential.</p>
+</div></details>
+<p><strong>15. Describe how a domestic washing machine uses a microcontroller, a programmable integrated circuit (PIC).</strong> [4]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>A microcontroller is a single integrated circuit containing a processor, memory and input and output pins, into which software is loaded; in the washing machine that software is the set of wash programmes. The chip reads the inputs, the programme selector, the door switch, the water-level and temperature sensors and the drum-speed sensor, and runs through the stored sequence for the chosen programme, switching outputs on and off at the right times: the inlet valves, the heater through a relay, the drum motor at the speeds required for washing and spinning, the pump and the display. Because the behaviour is in software rather than fixed wiring, one chip and one chassis can offer twenty programmes, timing and temperatures can be tuned without changing a component, and the manufacturer can update the programmes after the product is sold.</p>
+</div></details>
+<p><strong>16. Define an <em>embedded system</em> and outline its role in improving the functionality, efficiency and automation of an everyday product of your choice.</strong> [4]</p>
+<details class="answer"><summary>Show model answer</summary><div class="answer-body">
+<p>An embedded system is a computer, usually a microcontroller with its software, built into a product to carry out one dedicated task rather than general computing. In a modern bicycle light, the embedded system adds functionality a plain switch could not provide: several beam modes, a daytime flash pattern, and a battery gauge. It improves efficiency by dimming the LED when a light sensor reports daylight and by switching the light off when the accelerometer reports no movement for several minutes, so a charge lasts longer. It automates what the rider once did by hand, turning the light on when motion is detected and brightening it when a brake-like deceleration is sensed. The cost is a small circuit, a sensor and the need to keep the firmware working for the product&rsquo;s life.</p>
+</div></details>
+</section><details class="teacher-notes" id="teacher-s-notes"><summary><h2 class="tn-title">Teacher&rsquo;s notes</h2><span class="tn-hint">For staff · additional examples and activities</span></summary><div class="tn-body"><p><strong>Using the interactives.</strong> The <em>Input, process or output?</em>, <em>Analogue or digital?</em>, <em>Open or closed loop?</em> and <em>Passive or active?</em> sorters give immediate feedback with a reason, so use them as starters or in pairs after you have introduced a statement. The <em>Analogue signal and its digital copy</em> viewer lets students find, by trial, how bits and samples change the quality of a digital copy; its 5 V range is an example. The <em>V, I, R and P</em> calculator and the <em>SI multipliers</em> practice are for the units work of A3.4.4, and their values are typical examples. The <em>Logic gates</em> tool asks students to find all four rows of a truth table. The two symbol drills (picture to name and name to picture) are best repeated a few times, because the marks that separate similar symbols need practice. The <em>Night-light divider</em> uses a typical LDR curve, not a measured part, so compare it with readings from a real LDR on the breadboard activity below. The sorters for statements A3.4.1, A3.4.3 and A3.4.11, the multipliers practice, logic gates, the component matcher and the two symbol drills are core; the signal viewer, the V, I, R and P calculator, the passive-or-active sorter and the night-light divider are extra practice.</p>
+<p><strong>Build the night light twice.</strong> Students build the dark-activated LED circuit from A3.4.14 on a breadboard (LDR, 10 kΩ resistor, NPN transistor, LED and series resistor), measure the junction voltage with a multimeter as they cover the LDR, and record the voltage at which the LED switches. They then build the same behaviour on a micro:bit or Arduino, with the LDR divider on an analogue input and the threshold in code. The comparison surfaces most of the chapter: analogue input, digital decision, hardware against software thresholds, and how easily the software version gains a second rule such as a delay or a second sensor.</p>
+<p><strong>Printers, plotters and braille displays.</strong> Some teaching materials class these three outputs as analogue; this book classes them as digital, since each dot, step or pin is on or off (the course textbook does the same for printers and braille readers, and does not list plotters). The guide does not say: settle which you teach.</p>
+<p><strong>Teardown and block diagram.</strong> In small groups, students open a discarded battery-powered product (an electric toothbrush, a toy, a bicycle light; never a mains appliance, and with the batteries removed first), photograph the board and identify every component they can using the table in A3.4.6. They draw the product&rsquo;s block diagram, mark which signals are analogue and which digital, decide whether it has feedback, and present it in three minutes. Products with a microcontroller provoke the best discussion about which of its behaviour is hardware and which is software.</p>
+<p><strong>Units and multipliers with real parts.</strong> Each pair gets five resistors, three capacitors, a 9 V battery and a multimeter. They read each component&rsquo;s value from its colour bands or printed code, write it out in base units and with the right SI multiplier (4k7 is 4.7 kΩ is 4,700 Ω; 100n is 100 nF is 10⁻⁷ F), then measure the resistors and the battery voltage and the current each resistor passes. Fifteen minutes of handling real values does more for A3.4.4 than a worksheet.</p>
+<p><strong>Swap the divider.</strong> Students build the LDR potential divider, then swap the LDR and the fixed resistor and predict what changes before they measure; the light switch now works the other way round, which shows why the position of the sensor matters.</p>
+<p><strong>Symbols first.</strong> As a starter, give pairs cards of component names, symbols and jobs to match, then check them against the table in A3.4.6.</p>
+<p><strong>Discussion.</strong> When Google switched off the services behind its first Nest thermostats in October 2025, the devices still heated homes but lost the features they were sold on. Who should decide how long a connected product lives: the designer, the manufacturer, the owner or the law?</p></div></details></div><nav class="pager" aria-label="Previous and next"><a class="pager-prev" href="A3.3-mechanical-systems.html" rel="prev"><span class="pager-dir">Previous</span><span class="pager-label">A3.3 Introduction to mechanical systems</span></a><a class="pager-next" href="A4.1-manufacturing-techniques.html" rel="next"><span class="pager-dir">Next</span><span class="pager-label">A4.1 Manufacturing techniques</span></a></nav><footer class="book-footer tb-foot"><span class="tf-cell">DT Textbook</span><span class="tf-cell">A3.4 · Sheet 07 / 24</span><span class="tf-cell tf-wide">Compiled by Dr Keez · Independent teaching resource, not affiliated with the IBO · Text CC BY-SA 4.0</span></footer></article></main><nav class="book-nav cmap map-drawer" id="book-nav" aria-labelledby="book-nav-title"><div class="cmap-top"><h2 class="cmap-title" id="book-nav-title">Course map</h2><a class="cmap-home" href="index.html">Home</a></div><ul class="cmap-quick" aria-label="Study tools"><li><a href="syllabus-map.html">Syllabus map</a></li><li><a href="check.html">Check what I know</a></li><li><a href="flashcards.html">Flashcards</a></li><li><a href="practice.html">Practice mode</a></li><li><a href="papers.html">Practice papers</a></li><li><a href="product-analysis.html">Product analysis practice</a></li><li><a href="search.html">Search</a></li><li><a href="exam-technique.html#command-terms">Command terms</a></li><li><a href="index.html#settings">Level and backup</a></li></ul><div class="cmap-switch" role="group" aria-label="Arrange the map" hidden><button type="button" data-view="strand" aria-pressed="true">By column</button><button type="button" data-view="unit" aria-pressed="false">By unit</button></div><div class="cmap-grid cmap-strand"><div class="cmap-corner"></div><h3 class="cmap-col" data-strand="A"><span class="cmap-letter">A</span> Design in theory</h3><h3 class="cmap-col" data-strand="B"><span class="cmap-letter">B</span> Design in practice</h3><h3 class="cmap-col" data-strand="C"><span class="cmap-letter">C</span> Design in context</h3><p class="cmap-rowhead"><span class="cmap-n">1</span> People</p><div class="cmap-cell" data-strand="A"><span class="pg-sr">A Design in theory, People: </span><a class="map-tile" href="A1.1-ergonomics.html" data-c="A1.1" data-hl="0" data-strand="A" data-code="A1.1" data-title="Ergonomics"><span class="mt-code">A1.1</span><span class="mt-title">Ergonomics</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="B"><span class="pg-sr">B Design in practice, People: </span><a class="map-tile" href="B1.1-user-centred-design.html" data-c="B1.1" data-hl="0" data-strand="B" data-code="B1.1" data-title="User-centred design"><span class="mt-code">B1.1</span><span class="mt-title">User-centred design</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="C"><span class="pg-sr">C Design in context, People: </span><a class="map-tile" href="C1.1-responsibility.html" data-c="C1.1" data-hl="0" data-strand="C" data-code="C1.1" data-title="Responsibility of the designer"><span class="mt-code">C1.1</span><span class="mt-title">Responsibility of the designer</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C1.2-inclusive-design.html" data-c="C1.2" data-hl="0" data-strand="C" data-code="C1.2" data-title="Inclusive design"><span class="mt-code">C1.2</span><span class="mt-title">Inclusive design</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C1.3-beyond-usability.html" data-c="C1.3" data-hl="1" data-strand="C" data-code="C1.3" data-title="Beyond usability"><span class="mt-code">C1.3</span><span class="mt-title">Beyond usability</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><p class="cmap-rowhead"><span class="cmap-n">2</span> Process</p><div class="cmap-cell" data-strand="A"><span class="pg-sr">A Design in theory, Process: </span><a class="map-tile" href="A2.1-user-centred-research.html" data-c="A2.1" data-hl="0" data-strand="A" data-code="A2.1" data-title="User-centred research methods"><span class="mt-code">A2.1</span><span class="mt-title">User-centred research methods</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A2.2-prototyping-techniques.html" data-c="A2.2" data-hl="0" data-strand="A" data-code="A2.2" data-title="Prototyping techniques"><span class="mt-code">A2.2</span><span class="mt-title">Prototyping techniques</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2</span><span class="pg-sr">, Unit 2</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="B"><span class="pg-sr">B Design in practice, Process: </span><a class="map-tile" href="B2.1-design-process.html" data-c="B2.1" data-hl="0" data-strand="B" data-code="B2.1" data-title="The design process"><span class="mt-code">B2.1</span><span class="mt-title">The design process</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2</span><span class="pg-sr">, Unit 2</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B2.2-modelling-prototyping.html" data-c="B2.2" data-hl="0" data-strand="B" data-code="B2.2" data-title="Modelling and prototyping"><span class="mt-code">B2.2</span><span class="mt-title">Modelling and prototyping</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2 · U4</span><span class="pg-sr">, Units 2 and 4</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="C"><span class="pg-sr">C Design in context, Process: </span><a class="map-tile" href="C2.1-sustainability.html" data-c="C2.1" data-hl="0" data-strand="C" data-code="C2.1" data-title="Design for sustainability"><span class="mt-code">C2.1</span><span class="mt-title">Design for sustainability</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C2.2-circular-economy.html" data-c="C2.2" data-hl="0" data-strand="C" data-code="C2.2" data-title="Design for a circular economy"><span class="mt-code">C2.2</span><span class="mt-title">Design for a circular economy</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><p class="cmap-rowhead"><span class="cmap-n">3</span> Product</p><div class="cmap-cell" data-strand="A"><span class="pg-sr">A Design in theory, Product: </span><a class="map-tile" href="A3.1-material-classification.html" data-c="A3.1" data-hl="0" data-strand="A" data-code="A3.1" data-title="Material classification and properties"><span class="mt-code">A3.1</span><span class="mt-title">Material classification and properties</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A3.2-structural-systems.html" data-c="A3.2" data-hl="1" data-strand="A" data-code="A3.2" data-title="Introduction to structural systems"><span class="mt-code">A3.2</span><span class="mt-title">Introduction to structural systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A3.3-mechanical-systems.html" data-c="A3.3" data-hl="1" data-strand="A" data-code="A3.3" data-title="Introduction to mechanical systems"><span class="mt-code">A3.3</span><span class="mt-title">Introduction to mechanical systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A3.4-electronic-systems.html" data-c="A3.4" data-hl="1" data-strand="A" data-code="A3.4" data-title="Introduction to electronic systems" aria-current="page"><span class="mt-code">A3.4</span><span class="mt-title">Introduction to electronic systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U5</span><span class="pg-sr">, Unit 5</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="B"><span class="pg-sr">B Design in practice, Product: </span><a class="map-tile" href="B3.1-material-selection.html" data-c="B3.1" data-hl="0" data-strand="B" data-code="B3.1" data-title="Material selection"><span class="mt-code">B3.1</span><span class="mt-title">Material selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.2-structural-application.html" data-c="B3.2" data-hl="1" data-strand="B" data-code="B3.2" data-title="Structural systems application and selection"><span class="mt-code">B3.2</span><span class="mt-title">Structural systems application and selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.3-mechanical-application.html" data-c="B3.3" data-hl="1" data-strand="B" data-code="B3.3" data-title="Mechanical systems application and selection"><span class="mt-code">B3.3</span><span class="mt-title">Mechanical systems application and selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.4-electronic-application.html" data-c="B3.4" data-hl="1" data-strand="B" data-code="B3.4" data-title="Electronic systems application and selection"><span class="mt-code">B3.4</span><span class="mt-title">Electronic systems application and selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U5</span><span class="pg-sr">, Unit 5</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="C"><span class="pg-sr">C Design in context, Product: </span><a class="map-tile" href="C3.1-product-analysis.html" data-c="C3.1" data-hl="0" data-strand="C" data-code="C3.1" data-title="Product analysis and evaluation"><span class="mt-code">C3.1</span><span class="mt-title">Product analysis and evaluation</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C3.2-lifecycle-analysis.html" data-c="C3.2" data-hl="1" data-strand="C" data-code="C3.2" data-title="Life-cycle analysis"><span class="mt-code">C3.2</span><span class="mt-title">Life-cycle analysis</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><p class="cmap-rowhead"><span class="cmap-n">4</span> Production</p><div class="cmap-cell" data-strand="A"><span class="pg-sr">A Design in theory, Production: </span><a class="map-tile" href="A4.1-manufacturing-techniques.html" data-c="A4.1" data-hl="1" data-strand="A" data-code="A4.1" data-title="Manufacturing techniques"><span class="mt-code">A4.1</span><span class="mt-title">Manufacturing techniques</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U6</span><span class="pg-sr">, Unit 6</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="B"><span class="pg-sr">B Design in practice, Production: </span><a class="map-tile" href="B4.1-production-systems.html" data-c="B4.1" data-hl="1" data-strand="B" data-code="B4.1" data-title="Production systems"><span class="mt-code">B4.1</span><span class="mt-title">Production systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U6</span><span class="pg-sr">, Unit 6</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div><div class="cmap-cell" data-strand="C"><span class="pg-sr">C Design in context, Production: </span><a class="map-tile" href="C4.1-design-for-manufacture-strategies.html" data-c="C4.1" data-hl="1" data-strand="C" data-code="C4.1" data-title="Design for manufacture strategies"><span class="mt-code">C4.1</span><span class="mt-title">Design for manufacture strategies</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U6</span><span class="pg-sr">, Unit 6</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></div><div class="cmap-units" hidden><section class="cmap-u" data-unit="1"><h3 class="cmap-uhead"><span class="cmap-un">Unit 1</span> People &amp; Products</h3><p class="cmap-dates">24 Aug to 6 Nov 2026</p><div class="cmap-tiles"><a class="map-tile" href="A1.1-ergonomics.html" data-c="A1.1" data-hl="0" data-strand="A"><span class="mt-code">A1.1</span><span class="mt-title">Ergonomics</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A2.1-user-centred-research.html" data-c="A2.1" data-hl="0" data-strand="A"><span class="mt-code">A2.1</span><span class="mt-title">User-centred research methods</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B1.1-user-centred-design.html" data-c="B1.1" data-hl="0" data-strand="B"><span class="mt-code">B1.1</span><span class="mt-title">User-centred design</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C1.1-responsibility.html" data-c="C1.1" data-hl="0" data-strand="C"><span class="mt-code">C1.1</span><span class="mt-title">Responsibility of the designer</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C1.2-inclusive-design.html" data-c="C1.2" data-hl="0" data-strand="C"><span class="mt-code">C1.2</span><span class="mt-title">Inclusive design</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C1.3-beyond-usability.html" data-c="C1.3" data-hl="1" data-strand="C"><span class="mt-code">C1.3</span><span class="mt-title">Beyond usability</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C3.1-product-analysis.html" data-c="C3.1" data-hl="0" data-strand="C"><span class="mt-code">C3.1</span><span class="mt-title">Product analysis and evaluation</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U1</span><span class="pg-sr">, Unit 1</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></section><section class="cmap-u" data-unit="2"><h3 class="cmap-uhead"><span class="cmap-un">Unit 2</span> Process &amp; Visual Communication</h3><p class="cmap-dates">9 Nov 2026 to 15 Jan 2027</p><div class="cmap-tiles"><a class="map-tile" href="B2.1-design-process.html" data-c="B2.1" data-hl="0" data-strand="B"><span class="mt-code">B2.1</span><span class="mt-title">The design process</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2</span><span class="pg-sr">, Unit 2</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A2.2-prototyping-techniques.html" data-c="A2.2" data-hl="0" data-strand="A"><span class="mt-code">A2.2</span><span class="mt-title">Prototyping techniques</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2</span><span class="pg-sr">, Unit 2</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B2.2-modelling-prototyping.html" data-c="B2.2" data-hl="0" data-strand="B"><span class="mt-code">B2.2</span><span class="mt-title">Modelling and prototyping</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2 · U4</span><span class="pg-sr">, Units 2 and 4</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></section><section class="cmap-u" data-unit="3"><h3 class="cmap-uhead"><span class="cmap-un">Unit 3</span> Materials &amp; Responsible Choice</h3><p class="cmap-dates">18 Jan to 19 Mar 2027</p><div class="cmap-tiles"><a class="map-tile" href="A3.1-material-classification.html" data-c="A3.1" data-hl="0" data-strand="A"><span class="mt-code">A3.1</span><span class="mt-title">Material classification and properties</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.1-material-selection.html" data-c="B3.1" data-hl="0" data-strand="B"><span class="mt-code">B3.1</span><span class="mt-title">Material selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C2.1-sustainability.html" data-c="C2.1" data-hl="0" data-strand="C"><span class="mt-code">C2.1</span><span class="mt-title">Design for sustainability</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C2.2-circular-economy.html" data-c="C2.2" data-hl="0" data-strand="C"><span class="mt-code">C2.2</span><span class="mt-title">Design for a circular economy</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C3.2-lifecycle-analysis.html" data-c="C3.2" data-hl="1" data-strand="C"><span class="mt-code">C3.2</span><span class="mt-title">Life-cycle analysis</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U3</span><span class="pg-sr">, Unit 3</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></section><section class="cmap-u" data-unit="4"><h3 class="cmap-uhead"><span class="cmap-un">Unit 4</span> Engineering Function</h3><p class="cmap-dates">22 Mar to 7 May 2027</p><div class="cmap-tiles"><a class="map-tile" href="A3.2-structural-systems.html" data-c="A3.2" data-hl="1" data-strand="A"><span class="mt-code">A3.2</span><span class="mt-title">Introduction to structural systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.2-structural-application.html" data-c="B3.2" data-hl="1" data-strand="B"><span class="mt-code">B3.2</span><span class="mt-title">Structural systems application and selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="A3.3-mechanical-systems.html" data-c="A3.3" data-hl="1" data-strand="A"><span class="mt-code">A3.3</span><span class="mt-title">Introduction to mechanical systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.3-mechanical-application.html" data-c="B3.3" data-hl="1" data-strand="B"><span class="mt-code">B3.3</span><span class="mt-title">Mechanical systems application and selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U4</span><span class="pg-sr">, Unit 4</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B2.2-modelling-prototyping.html" data-c="B2.2" data-hl="0" data-strand="B"><span class="mt-code">B2.2</span><span class="mt-title">Modelling and prototyping</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U2 · U4</span><span class="pg-sr">, Units 2 and 4</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></section><section class="cmap-u" data-unit="5"><h3 class="cmap-uhead"><span class="cmap-un">Unit 5</span> Smart Products</h3><p class="cmap-dates">30 Aug to 1 Oct 2027 <span class="cmap-prov">provisional</span></p><div class="cmap-tiles"><a class="map-tile" href="A3.4-electronic-systems.html" data-c="A3.4" data-hl="1" data-strand="A" aria-current="page"><span class="mt-code">A3.4</span><span class="mt-title">Introduction to electronic systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U5</span><span class="pg-sr">, Unit 5</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B3.4-electronic-application.html" data-c="B3.4" data-hl="1" data-strand="B"><span class="mt-code">B3.4</span><span class="mt-title">Electronic systems application and selection</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U5</span><span class="pg-sr">, Unit 5</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></section><section class="cmap-u" data-unit="6"><h3 class="cmap-uhead"><span class="cmap-un">Unit 6</span> Manufacture at Scale</h3><p class="cmap-dates">11 Oct 2027 to 21 Jan 2028 <span class="cmap-prov">provisional</span></p><div class="cmap-tiles"><a class="map-tile" href="A4.1-manufacturing-techniques.html" data-c="A4.1" data-hl="1" data-strand="A"><span class="mt-code">A4.1</span><span class="mt-title">Manufacturing techniques</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U6</span><span class="pg-sr">, Unit 6</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="B4.1-production-systems.html" data-c="B4.1" data-hl="1" data-strand="B"><span class="mt-code">B4.1</span><span class="mt-title">Production systems</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U6</span><span class="pg-sr">, Unit 6</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a><a class="map-tile" href="C4.1-design-for-manufacture-strategies.html" data-c="C4.1" data-hl="1" data-strand="C"><span class="mt-code">C4.1</span><span class="mt-title">Design for manufacture strategies</span><span class="mt-meta"><span class="mt-unit"><span aria-hidden="true">U6</span><span class="pg-sr">, Unit 6</span></span><span class="mt-hl">HL<span class="pg-sr"> only</span></span></span><span class="mt-dim" aria-hidden="true"><i></i></span></a></div></section></div><p class="nav-level-note" id="nav-level-note" hidden>Showing SL chapters: HL-only chapters are hidden. Change your level at the foot of the <a href="index.html#settings">home page</a>.</p><div class="cmap-more"><div class="nav-group"><h3 class="nav-group-title">Introduction</h3><ul><li><a href="00-introduction.html">Introduction</a></li></ul></div><div class="nav-group"><h3 class="nav-group-title">Reference</h3><ul><li><a href="design-project.html">Design project (IA – Internal Assessment)</a></li><li><a href="exam-technique.html">Exam technique</a></li><li><a href="formulas.html">Formula sheet</a></li><li><a href="pathways.html">Pathways</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="EE-extended-essay.html">Extended essay</a></li><li><a href="teacher-view.html">Teacher view</a></li></ul></div></div></nav></div>
+</body>
+</html>
